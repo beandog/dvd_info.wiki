@@ -6,7 +6,7 @@ By default, '''dvd_info --json''' will display all information about all the tra
 
 Sample output:
 
-<code>
+<pre>
 {
  "dvd": {
   "title": "BATMAN_BEYOND_SEASON_1_DISC_1",
@@ -1121,4 +1121,4 @@ Sample output:
   }
  ]
 }
-</code>
+</pre>
