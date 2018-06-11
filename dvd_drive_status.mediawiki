@@ -22,3 +22,13 @@ dvd_drive_status will send to stdout its status, but also uses exit codes as wel
 6 - could not open path / filename
 7 - unknown error
 </pre>
+
+Here's an example of waiting for a drive to be closed:
+
+<code>
+#!/bin/bash
+dvd_eject -t /dev/sr0
+while true; do
+   drive_status=`dvd_drive_status /dev/sr0 > /dev/null`
+   if [[ $? -eq 4 ]]; then break; fi
+done
