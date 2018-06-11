@@ -2,6 +2,8 @@
 
 The dvd_eject program will either eject a tray or close it, and wait for its status to be ready (depending on OS support).
 
+The program ''does not'' (as of this writing) unmount a '''mounted drive'''. Use ''eject'' for that instead. It's kind of tricky doing that properly and safely, which is why the feature is not included.
+
 '''Syntax:'''
 
 <pre>
