@@ -30,7 +30,7 @@ $ dvd_eject
 '''Sample close tray:'''
 
 <pre>
-dvd_eject -t
+$ dvd_eject -t
 [Close Drive Tray]
 * Device: /dev/sr0
 * Prepping crew, sir ... at your command!
