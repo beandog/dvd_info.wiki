@@ -1,0 +1,401 @@
+== dvd_info / dvd_info / Sample Human-Readable Output ==
+
+[[dvd_info]] can display summary information about a track, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
+
+By default, dvd_info will display information about the longest track on the DVD. This can be overriden with the '''-t''' or '''--track''' option.
+
+==== dvd_info ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Longest track: 06
+</pre>
+
+==== dvd_info --video ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+Longest track: 06
+</pre>
+
+==== dvd_info --audio ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Longest track: 06
+</pre>
+
+==== dvd_info --chapters ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Chapter: 01, Length: 00:21:59.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Chapter: 01, Length: 00:21:11.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Chapter: 01, Length: 00:21:59.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Chapter: 01, Length: 00:21:11.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+        Chapter: 01, Length: 00:00:12.000
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:21:34.534
+        Chapter: 02, Length: 00:20:27.700
+        Chapter: 03, Length: 00:21:20.000
+        Chapter: 04, Length: 00:20:42.000
+        Chapter: 05, Length: 00:20:45.000
+        Chapter: 06, Length: 00:00:00.500
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:21:16.667
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:21:34.534
+        Chapter: 02, Length: 00:00:00.500
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:20:27.700
+        Chapter: 02, Length: 00:00:00.500
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:21:20.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:20:42.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:20:45.000
+        Chapter: 02, Length: 00:00:00.500
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Chapter: 01, Length: 00:21:16.667
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+        Chapter: 01, Length: 00:00:12.000
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+        Chapter: 01, Length: 00:00:21.667
+Longest track: 06
+</pre>
+
+==== dvd_info --subtitles ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+Longest track: 06
+</pre>
+
+==== dvd_info --cells ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Cell: 01, Length: 00:21:59.000, First sector: 3744, Last sector: 465115
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Cell: 01, Length: 00:21:11.000, First sector: 465116, Last sector: 909501
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Cell: 01, Length: 00:21:59.000, First sector: 3744, Last sector: 465115
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Cell: 01, Length: 00:21:11.000, First sector: 465116, Last sector: 909501
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+	Cell: 01, Length: 00:00:12.000, First sector: 0, Last sector: 3743
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:00:04.700, First sector: 0, Last sector: 1576
+	Cell: 02, Length: 00:21:29.834, First sector: 1577, Last sector: 437169
+	Cell: 03, Length: 00:00:04.700, First sector: 437170, Last sector: 438746
+	Cell: 04, Length: 00:20:23.000, First sector: 438747, Last sector: 851223
+	Cell: 05, Length: 00:21:20.000, First sector: 851224, Last sector: 1282812
+	Cell: 06, Length: 00:20:42.000, First sector: 1282813, Last sector: 1701894
+	Cell: 07, Length: 00:20:45.000, First sector: 1701895, Last sector: 2121517
+	Cell: 08, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:21:16.667, First sector: 2121518, Last sector: 2552644
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:00:04.700, First sector: 0, Last sector: 1576
+	Cell: 02, Length: 00:21:29.834, First sector: 1577, Last sector: 437169
+	Cell: 03, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:00:04.700, First sector: 437170, Last sector: 438746
+	Cell: 02, Length: 00:20:23.000, First sector: 438747, Last sector: 851223
+	Cell: 03, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:21:20.000, First sector: 851224, Last sector: 1282812
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:20:42.000, First sector: 1282813, Last sector: 1701894
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:20:45.000, First sector: 1701895, Last sector: 2121517
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Cell: 01, Length: 00:21:16.667, First sector: 2121518, Last sector: 2552644
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Cell: 01, Length: 00:00:12.000, First sector: 0, Last sector: 4072
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Cell: 01, Length: 00:00:21.667, First sector: 0, Last sector: 7379
+Longest track: 06
+</pre>
+
+==== dvd_info --all ====
+
+<pre>
+Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
+Track: 01, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+        Chapter: 01, Length: 00:21:59.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:21:59.000, First sector: 3744, Last sector: 465115
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 02, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+        Chapter: 01, Length: 00:21:11.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:21:11.000, First sector: 465116, Last sector: 909501
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 03, Length: 00:21:59.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+        Chapter: 01, Length: 00:21:59.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:21:59.000, First sector: 3744, Last sector: 465115
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 04, Length: 00:21:11.500, Chapters: 02, Cells: 02, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+        Chapter: 01, Length: 00:21:11.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:21:11.000, First sector: 465116, Last sector: 909501
+	Cell: 02, Length: 00:00:00.500, First sector: 909502, Last sector: 909505
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 05, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 02, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Audio: 02, Language: en, Codec: ac3, Channels: 2, Stream id: 0x81, Active: yes
+        Chapter: 01, Length: 00:00:12.000
+	Cell: 01, Length: 00:00:12.000, First sector: 0, Last sector: 3743
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 06, Length: 01:44:49.734, Chapters: 06, Cells: 08, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:21:34.534
+        Chapter: 02, Length: 00:20:27.700
+        Chapter: 03, Length: 00:21:20.000
+        Chapter: 04, Length: 00:20:42.000
+        Chapter: 05, Length: 00:20:45.000
+        Chapter: 06, Length: 00:00:00.500
+	Cell: 01, Length: 00:00:04.700, First sector: 0, Last sector: 1576
+	Cell: 02, Length: 00:21:29.834, First sector: 1577, Last sector: 437169
+	Cell: 03, Length: 00:00:04.700, First sector: 437170, Last sector: 438746
+	Cell: 04, Length: 00:20:23.000, First sector: 438747, Last sector: 851223
+	Cell: 05, Length: 00:21:20.000, First sector: 851224, Last sector: 1282812
+	Cell: 06, Length: 00:20:42.000, First sector: 1282813, Last sector: 1701894
+	Cell: 07, Length: 00:20:45.000, First sector: 1701895, Last sector: 2121517
+	Cell: 08, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 07, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:21:16.667
+	Cell: 01, Length: 00:21:16.667, First sector: 2121518, Last sector: 2552644
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 08, Length: 00:21:35.033, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:21:34.534
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:00:04.700, First sector: 0, Last sector: 1576
+	Cell: 02, Length: 00:21:29.834, First sector: 1577, Last sector: 437169
+	Cell: 03, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 09, Length: 00:20:28.200, Chapters: 02, Cells: 03, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:20:27.700
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:00:04.700, First sector: 437170, Last sector: 438746
+	Cell: 02, Length: 00:20:23.000, First sector: 438747, Last sector: 851223
+	Cell: 03, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 10, Length: 00:21:20.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:21:20.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:21:20.000, First sector: 851224, Last sector: 1282812
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 11, Length: 00:20:42.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:20:42.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:20:42.000, First sector: 1282813, Last sector: 1701894
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 12, Length: 00:20:45.500, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:20:45.000
+        Chapter: 02, Length: 00:00:00.500
+	Cell: 01, Length: 00:20:45.000, First sector: 1701895, Last sector: 2121517
+	Cell: 02, Length: 00:00:00.500, First sector: 2552645, Last sector: 2552648
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 13, Length: 00:21:16.667, Chapters: 01, Cells: 01, Audio streams: 01, Subpictures: 02
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
+        Chapter: 01, Length: 00:21:16.667
+	Cell: 01, Length: 00:21:16.667, First sector: 2121518, Last sector: 2552644
+        Subtitle: 01, Language: fr, Stream id: 0x20, Active: yes
+        Subtitle: 02, Language: es, Stream id: 0x21, Active: yes
+Track: 14, Length: 00:00:12.000, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Chapter: 01, Length: 00:00:12.000
+	Cell: 01, Length: 00:00:12.000, First sector: 0, Last sector: 4072
+Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Subpictures: 00
+	Video format: NTSC, Aspect ratio: 4:3, Width: 720, Height: 480, FPS: 29.97, Display format: Unset
+        Chapter: 01, Length: 00:00:21.667
+	Cell: 01, Length: 00:00:21.667, First sector: 0, Last sector: 7379
+Longest track: 06
+</pre>
