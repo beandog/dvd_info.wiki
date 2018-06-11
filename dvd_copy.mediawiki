@@ -65,7 +65,7 @@ dvd_copy will copy the content of the track including its video and all the audi
 
 ==== Chapters ====
 
-dvd_copy by default will copy all the chapters on a track. This can be overridden using ''<nowiki>-c #-#</nowiki> arguments.
+dvd_copy by default will copy all the chapters on a track. This can be overridden using ''<nowiki>-c #-#</nowiki>'' arguments.
 
 Copy the second through fifth chapters:
 
