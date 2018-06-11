@@ -42,6 +42,14 @@ dvd_copy does not copy the VobSub format subtitles, which are images that overla
 
 Closed caption (cc) subtitles are present in the MPEG2 program stream, and as such is included in the file copied.
 
+==== Output Filename ====
+
+By default, dvd_copy will save the file to dvd_track_<track_number>.vob. The filename can be overriden using the ''-o'' argument:
+
+<pre>
+dvd_copy -o dvd_video.vob
+</pre>
+
 ==== Dumping to stdout ====
 
 You an use dvd_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to a player.
