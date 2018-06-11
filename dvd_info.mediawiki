@@ -4,6 +4,6 @@ The '''dvd_info''' program (part of the dvd_info project) will display DVD conte
 
 ==== Sample Output ====
 
-* [[dvd_info-Sample-Human-Readable-Output|Human-Readable]]
+* [[dvd_info-Sample-Human-Readable-Output|Human-Readable]] - similar to ''lsdvd''
 * [[dvd_info-Sample-JSON-Output|JSON]]
-* [[dvd_info_sample_ogm|OGM Chapters]]
+* [[dvd_info-Sample-OGM-Chapter-Format|OGM Chapters]] - similar to ''dvdxchap''
