@@ -1,0 +1,24 @@
+== dvd_info / dvd_drive_status ==
+
+The dvd_drive_status program will check the kernel to get an accurate state of the optical drive. This is necessary if you are waiting to know exactly when a drive is completely ready to poll.
+
+The ''eject'' program (through no fault of its own) will send a command to the optical drive to close its tray, and then exit. The drive, however, can be in a ''polling'' state, meaning it is accessing the disc, or waiting for the components to become ready.
+
+There are four states that an optical drive can be in:
+
+* open
+* closed with no disc
+* closed with a disc
+* polling
+
+dvd_drive_status will send to stdout its status, but also uses exit codes as well.
+
+<pre>
+1 - no disc
+2 - tray open
+3 - drive not ready
+4 - closed with disc
+5 - path / filename is not a DVD drive
+6 - could not open path / filename
+7 - unknown error
+</pre>
