@@ -1,0 +1,55 @@
+== dvd_info / dvd_copy ==
+
+The ''dvd_copy'' program will copy a track or track and specific chapters from a DVD to a filename, or to stdout.
+
+By default ''dvd_copy'' will copy the longest track, which can be overridden with the ''--track'' argument.
+
+==== Source ====
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory.
+
+* dvd_copy
+* dvd_copy /dev/sr1
+* dvd_copy dvd_video.iso
+* dvd_copy ~/Videos/DVD/
+
+==== Format ====
+
+The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container with MPEG2 video. These are commonly referred to as VOB files. Either ''.vob'' or ''.mpg'' are applicable extension names.
+
+<pre>
+dvd_copy -o dvd_video.vob
+dvd_copy -o dvd_video.mpg
+</pre>
+
+You can use a program like [http://ffmpeg.org/ ffprobe] or [https://mediaarea.net/en/MediaInfo MediaInfo] to display more details about the copy.
+
+<pre>
+Input #0, mpeg, from 'dvd_track_01.vob:':
+  Duration: N/A, start: 0.280633, bitrate: N/A
+    Stream #0:0[0x1bf]: Data: dvd_nav_packet
+    Stream #0:1[0x1e0]: Video: mpeg2video (Main), yuv420p(tv, top first), 720x480 [SAR 8:9 DAR 4:3], Closed Captions, 29.97 fps, 29.97 tbr, 90k tbn, 59.94 tbc
+    Stream #0:2[0x80]: Audio: ac3, 48000 Hz, stereo, fltp, 192 kb/s
+</pre>
+
+==== Audio / Video ====
+
+dvd_copy will copy the content of the track including its video and all the audio streams within it.
+
+==== Subtitles ====
+
+dvd_copy does not copy the VobSub format subtitles, which are images that overlaid onto the video during playback by the media player software. These are a part of the DVD filesystem, and not the file itself.
+
+Closed caption (cc) subtitles are present in the MPEG2 program stream, and as such is included in the file copied.
+
+==== Dumping to stdout ====
+
+You an use dvd_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to a player.
+
+Simply pass the output filename as ''-''
+
+One example of using a pipe would to be send it directly to [http://ffmpeg.org ffmpeg]] to remux it to another format:
+
+<pre>
+dvd_copy -o - | ffmpeg -codec copy dvd_video.mkv
+</pre>
