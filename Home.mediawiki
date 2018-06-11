@@ -9,3 +9,5 @@ Programs include:
 * [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status
 * [[dvd_eject]] - eject or close tray and wait for drive to be in a ready state
 * [[dvd_extract_mpeg]] - copy the MPEG2 video content from a DVD
+
+dvd_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and NetBSD.
