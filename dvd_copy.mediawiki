@@ -71,7 +71,7 @@ Closed caption (cc) subtitles are present in the MPEG2 program stream, and as su
 
 ==== Output Filename ====
 
-By default, dvd_copy will save the file to dvd_track_<track_number>.vob. The filename can be overriden using the ''-o'' argument:
+By default, dvd_copy will save the file to <nowiki>dvd_track_<track_number>.vob</nowiki>. The filename can be overriden using the ''-o'' argument:
 
 <pre>
 dvd_copy -o dvd_video.vob
