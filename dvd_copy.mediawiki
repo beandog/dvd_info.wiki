@@ -83,8 +83,14 @@ You an use dvd_copy to pipe the output directly to stdout. This is useful if, fo
 
 Simply pass the output filename as ''-''
 
-One example of using a pipe would to be send it directly to [http://ffmpeg.org ffmpeg]] to remux it to another format:
+One example of using a pipe would to be send it directly to [http://ffmpeg.org ffmpeg] to remux it to another format:
 
 <pre>
-dvd_copy -o - | ffmpeg -codec copy dvd_video.mkv
+dvd_copy -o - | ffmpeg -i - -codec copy dvd_video.mkv
+</pre>
+
+Or even re-encode it:
+
+<pre>
+dvd_copy -o | ffmpeg -i - dvd_video.mp4
 </pre>
