@@ -8,7 +8,6 @@ Programs include:
 * [[dvd_copy]] - copy tracks, chapters, from a DVD to a file or stdout
 * [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status
 * [[dvd_eject]] - eject or close tray and wait for drive to be in a ready state
-* [[dvd_extract_mpeg]] - copy the MPEG2 video content from a DVD
 
 ----
 
