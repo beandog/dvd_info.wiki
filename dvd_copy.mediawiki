@@ -92,5 +92,5 @@ dvd_copy -o - | ffmpeg -i - -codec copy dvd_video.mkv
 Or even re-encode it:
 
 <pre>
-dvd_copy -o | ffmpeg -i - dvd_video.mp4
+dvd_copy -o - | ffmpeg -i - dvd_video.mp4
 </pre>
