@@ -31,5 +31,6 @@ dvd_eject -t /dev/sr0
 while true; do
    drive_status=`dvd_drive_status /dev/sr0 > /dev/null`
    if [[ $? -eq 4 ]]; then break; fi
+   sleep 1
 done
 </pre>
