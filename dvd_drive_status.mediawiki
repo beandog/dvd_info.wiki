@@ -27,10 +27,12 @@ Here's an example of waiting for a drive to be closed:
 
 <pre>
 #!/bin/bash
-dvd_eject -t /dev/sr0
+eject -t
 while true; do
-   drive_status=`dvd_drive_status /dev/sr0 > /dev/null`
+   drive_status=`dvd_drive_status > /dev/null`
    if [[ $? -eq 4 ]]; then break; fi
    sleep 1
 done
 </pre>
+
+Alternatively, you can use [[dvd_eject]] to close a tray and return control once it has finished polling.
