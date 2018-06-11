@@ -2,11 +2,11 @@
 
 To make life easier for developers or programmers, [[dvd_info]] can output the same information in JSON.
 
-By default, ''dvd_info --json'' will display all information about all the tracks. You can limit to one track using ''dvd_info --json --track <track>''.
+By default, '''dvd_info --json''' will display all information about all the tracks. You can limit to one track using '''dvd_info --json --track <track>'''.
 
 Sample output:
 
-<pre>
+<code>
 {
  "dvd": {
   "title": "BATMAN_BEYOND_SEASON_1_DISC_1",
@@ -1121,4 +1121,4 @@ Sample output:
   }
  ]
 }
-</pre>
+</code>
