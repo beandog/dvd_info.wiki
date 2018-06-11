@@ -63,6 +63,16 @@ Format settings, picture structure       : Frame
 
 dvd_copy will copy the content of the track including its video and all the audio streams within it.
 
+==== Chapters ====
+
+dvd_copy by default will copy all the chapters on a track. This can be overridden using <nowiki>--chapters <first>-<last></nowiki> arguments.
+
+Copy the second through fifth chapters:
+
+<code>
+dvd_copy -c 2-5
+</code>
+
 ==== Subtitles ====
 
 dvd_copy does not copy the VobSub format subtitles, which are images that overlaid onto the video during playback by the media player software. These are a part of the DVD filesystem, and not the file itself.
