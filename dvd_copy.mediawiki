@@ -65,7 +65,7 @@ dvd_copy will copy the content of the track including its video and all the audi
 
 ==== Chapters ====
 
-dvd_copy by default will copy all the chapters on a track. This can be overridden using <nowiki>--chapters <first>-<last></nowiki> arguments.
+dvd_copy by default will copy all the chapters on a track. This can be overridden using ''<nowiki>-c #-#</nowiki> arguments.
 
 Copy the second through fifth chapters:
 
@@ -81,7 +81,7 @@ Closed caption (cc) subtitles are present in the MPEG2 program stream, and as su
 
 ==== Output Filename ====
 
-By default, dvd_copy will save the file to <nowiki>dvd_track_<track_number>.vob</nowiki>. The filename can be overriden using the ''-o'' argument:
+By default, dvd_copy will save the file to ''<nowiki>dvd_track_<track_number>.vob</nowiki>''. The filename can be overriden using the ''-o'' argument:
 
 <pre>
 dvd_copy -o dvd_video.vob
