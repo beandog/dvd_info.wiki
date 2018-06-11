@@ -1,6 +1,6 @@
 == dvd_info / dvd_info / Sample OGM Chapter Format ==
 
-The [[https://www.bunkus.org/videotools/ogmtools/|ogmtools]] package includes a program called [[https://www.bunkus.org/videotools/ogmtools/dvdxchap.1.html|dvdxchap]] which will output a list of chapters in a format that can then be used by [[mkvmerge|https://mkvtoolnix.download/doc/mkvmerge.html#mkvmerge.chapters]] simple chapter format.
+The [https://www.bunkus.org/videotools/ogmtools/ ogmtools] package includes a program called [https://www.bunkus.org/videotools/ogmtools/dvdxchap.1.html dvdxchap] which will output a list of chapters in a format that can then be used by [https://mkvtoolnix.download/doc/mkvmerge.html#mkvmerge.chapters mkvmerge] simple chapter format.
 
 dvd_info provides the same functionality, when the --ogm argument is passed. By default, dvd_info will display the longest track, and the track number can be overriden using the --track argument.
 
