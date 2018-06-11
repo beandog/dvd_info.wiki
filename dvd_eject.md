@@ -2,7 +2,7 @@
 
 The dvd_eject program will either eject a tray or close it, and wait for its status to be ready (depending on OS support).
 
-Syntax:
+'''Syntax:'''
 
 <pre>
 $ dvd_eject <device>
@@ -12,10 +12,22 @@ The optical disc drive will use the default name for its OS.
 
 When closing the tray, dvd_eject will wait for the drive to be in a "ready" state before exiting.
 
-Sample close tray:
+'''Sample open tray:'''
 
 <pre>
-$ dvd_eject -t
+$ dvd_eject 
+[Open Drive Tray]
+* Device: /dev/sr0
+* Prepping crew, sir ... at your command!
+* Docking port status: closed
+* Releasing docking clamps ...
+* Leaving space dock ...
+* Awaiting clearance for warp speed, captain ... engaging at warp 5.1 sir!
+</pre>
+
+'''Sample close tray:'''
+
+<pre>
 dvd_eject -t
 [Close Drive Tray]
 * Device: /dev/sr0
