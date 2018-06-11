@@ -8,10 +8,12 @@ By default ''dvd_copy'' will copy the longest track, which can be overridden wit
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory.
 
-* dvd_copy
-* dvd_copy /dev/sr1
-* dvd_copy dvd_video.iso
-* dvd_copy ~/Videos/DVD/
+<pre>
+dvd_copy
+dvd_copy /dev/sr1
+dvd_copy dvd_video.iso
+dvd_copy ~/Videos/DVD/
+</pre>
 
 ==== Format ====
 
