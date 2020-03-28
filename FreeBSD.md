@@ -7,3 +7,4 @@ Then you can install as normal:
 * autoreconf
 * ./configure
 * make
+* make install
