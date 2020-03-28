@@ -11,4 +11,4 @@ Programs include:
 
 ----
 
-dvd_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and [[NetBSD]].
+dvd_info has been tested on GNU/Linux, OpenBSD, [[FreeBSD]], and [[NetBSD]].
