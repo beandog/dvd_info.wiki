@@ -1,5 +1,3 @@
-# FreeBSD
-
 You will need to install build dependencies first:
 
 * pkg install libdvdread libdvdcss pkgconf autoconf automake
