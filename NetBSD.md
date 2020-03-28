@@ -1,5 +1,3 @@
-= NetBSD =
-
 Before using dvd_info, libdvdread must be installed with libdvdcss enabled.
 
 Download [[libdvdcss|https://download.videolan.org/pub/libdvdcss/]] into _/usr/pkgsrc/distfiles_ directory.
