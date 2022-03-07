@@ -1,0 +1,11 @@
+== Dependencies ==
+
+You will need the ''libdvdread'' package installed before dvd_info will work.
+
+<pre>
+pkg_add libdvdread
+</pre>
+
+== Device Name ==
+
+The default device name on OpenBSD is ''/dev/rcd0c''
