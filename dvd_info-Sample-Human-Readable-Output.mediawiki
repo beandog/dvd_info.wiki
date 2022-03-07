@@ -6,13 +6,14 @@ By default, dvd_info will display information about all the tracks. This can be 
 
 ==== Source ====
 
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. Depending on your operating system, it will guess the default DVD device name.
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
 <pre>
-dvd_copy
-dvd_copy /dev/sr1
-dvd_copy dvd_video.iso
-dvd_copy ~/Videos/DVD/
+dvd_info
+dvd_info /dev/sr1
+dvd_info dvd_video.iso
+dvd_info ~/Videos/DVD/
+dvd_info D:
 </pre>
 
 ==== Track ====
