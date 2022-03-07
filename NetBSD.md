@@ -7,4 +7,4 @@ Build libdvdread using pkgsrc
 * cd /usr/pkgsrc/multimedia/libdvdread
 * make PKG_OPTIONS.libdvdread=dvdcss install
 
-Then dvd_info can be installed as normal.
+Then dvd_info can be configured and installed as normal.
