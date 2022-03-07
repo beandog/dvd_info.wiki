@@ -15,4 +15,4 @@ Programs include:
 
 ----
 
-dvd_info has been tested on GNU/Linux, OpenBSD, [[FreeBSD]], [[NetBSD]], and Cygwin.
+dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]], and Cygwin.
