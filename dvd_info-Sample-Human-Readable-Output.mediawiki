@@ -4,6 +4,41 @@
 
 By default, dvd_info will display information about all the tracks. This can be overriden with the '''-t''' or '''--track''' option.
 
+==== Usage ====
+
+<pre>
+Usage: dvd_info [path] [options]
+
+Options:
+  -t, --track <number>  Limit to selected track (default: all tracks)
+  -j, --json            Display output in JSON format
+
+Detailed information:
+  -v, --video           Display video streams
+  -a, --audio           Display audio streams
+  -s, --subtitles       Display VobSub subtitles
+  -c, --chapters        Display chapters
+  -d, --cells           Display cells
+  -x, --all             Display all
+
+Narrow results:
+  -l, --longest		Track with the longest length
+  -A, --has-audio       Track has audio streams
+  -S, --has-subtitles   Track has VobSub subtitles
+  -E, --seconds <secs>  Track has minimum number of seconds
+  -M, --minutes <mins>  Track has minimum number of minutes
+  -T, --vts <number>    Track is in video title set number
+  -L, --valid		Track is marked as valid
+
+Other:
+  -i, --id		Display DVD ID only
+  -u, --volume		Display DVD UDF volume name only (for ISO or disc)
+  -g, --xchap           Display title's chapter format for mkvmerge
+  -h, --help            Display these help options
+      --version         Display version
+
+DVD path can be a device name, a single file, or a directory</pre>
+
 ==== Source ====
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
