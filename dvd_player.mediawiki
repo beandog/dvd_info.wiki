@@ -1,0 +1,33 @@
+dvd_player is a small DVD GUI player using [https://mpv.io/ libmpv] as its backend.
+
+== Usage ==
+
+<pre>
+dvd_player [path] [options]
+
+Options:
+  -f, --fullscreen              Display in fullscreen mode
+  -t, --track <#>               Playback track number (default: longest valid)
+  -c, --chapter <#>[-#]         Playback chapter number or range (default: all)
+  -a, --alang <language>        Select audio language, two character code (default: first audio track)
+  -A, --aid <#>                 Select audio track ID
+  -s, --slang <language>        Select subtitles language, two character code (default: no subtitles)
+  -S, --sid <#>                 Select subtitles track ID
+  -d, --detelecine              Detelecine video
+  -v, --verbose                 Verbose output
+  -h, --help			Show this help text and exit
+</pre>
+
+See also ''man dvd_player''
+
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+
+<pre>
+dvd_info
+dvd_info /dev/sr1
+dvd_info dvd_video.iso
+dvd_info ~/Videos/DVD/
+dvd_info D:
+</pre>
