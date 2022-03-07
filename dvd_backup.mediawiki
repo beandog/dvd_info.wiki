@@ -13,6 +13,8 @@ Options:
 DVD path can be a device name, a single file, or a directory
 </pre>
 
+See also ''man dvd_backup''
+
 == Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
