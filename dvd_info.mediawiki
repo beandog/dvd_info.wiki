@@ -1,14 +1,10 @@
 The '''dvd_info''' program will display DVD content in human-readable, JSON, or OGM chapter formats.
 
-==== Sample Output ====
-
-* [[dvd_info-Sample-Human-Readable-Output|Human-Readable]] - similar to ''lsdvd''
-* [[dvd_info-Sample-JSON-Output|JSON]]
-* [[dvd_info-Sample-OGM-Chapter-Format|OGM Chapters]] - similar to ''dvdxchap''
-
 [[dvd_info]] can display summary information about a track, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells. It began as a clone of [https://sourceforge.net/projects/lsdvd/ lsdvd], and has since added many features.
 
 By default, dvd_info will display information about all the tracks. This can be overriden with the '''-t''' or '''--track''' option.
+
+See also ''man dvd_info''
 
 == Usage ==
 
