@@ -1,4 +1,4 @@
-== dvd_info / dvd_info / Sample OGM Chapter Format ==
+== dvd_info: Sample OGM Chapter Format ==
 
 The [https://www.bunkus.org/videotools/ogmtools/ ogmtools] package includes a program called [https://www.bunkus.org/videotools/ogmtools/dvdxchap.1.html dvdxchap] which will output a list of chapters in a format that can then be used by [https://mkvtoolnix.download/doc/mkvmerge.html#mkvmerge.chapters mkvmerge] simple chapter format.
 
