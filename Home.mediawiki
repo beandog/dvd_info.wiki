@@ -7,7 +7,9 @@ Programs include:
 * [[dvd_info]] - display information about a DVD in human-readable, JSON, or OGM chapter formats.
 * [[dvd_copy]] - copy tracks, chapters, from a DVD to a file or stdout
 * [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status
-* [[dvd_eject]] - eject or close tray and wait for drive to be in a ready state
+* [[dvd_eject]] - eject or close tray and wait for drive to be in a ready state (GNU/Linux only)
+* [[dvd_backup]] - back up a DVD to the filesystem
+* [[dvd_debug]] - display extensive information about a DVD
 
 ----
 
