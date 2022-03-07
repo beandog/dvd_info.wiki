@@ -1,10 +1,8 @@
-== dvd_info: Sample Human-Readable Output ==
-
 [[dvd_info]] can display summary information about a track, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells. It began as a clone of [https://sourceforge.net/projects/lsdvd/ lsdvd], and has since added many features.
 
 By default, dvd_info will display information about all the tracks. This can be overriden with the '''-t''' or '''--track''' option.
 
-==== Usage ====
+== Usage ==
 
 <pre>
 Usage: dvd_info [path] [options]
@@ -39,7 +37,7 @@ Other:
 
 DVD path can be a device name, a single file, or a directory</pre>
 
-==== Source ====
+== Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
@@ -51,7 +49,7 @@ dvd_info ~/Videos/DVD/
 dvd_info D:
 </pre>
 
-==== Track ====
+== Track ==
 
 You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' argument.
 
@@ -59,7 +57,7 @@ By default, all tracks are displayed.
 
 You can display only the longest track by using ''<nowiki>-l</nowiki>'' or ''<nowiki>--longest</nowiki>''. Note that if there are two tracks of the same length, it will display the first one with that length.
 
-==== Other Outputs ====
+== Other Outputs ==
 
 For shell scripting, dvd_info has two outputs that may be helpful.
 
@@ -77,7 +75,7 @@ $ dvd_info --volume
 TEENAGE_MUTANT_NINJA_TURTLES
 </pre>
 
-==== dvd_info ====
+== dvd_info ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
@@ -103,7 +101,7 @@ Track: 19, Length: 00:27:26.333, Chapters: 08, Cells: 08, Audio streams: 01, Sub
 Track: 20, Length: 00:04:23.533, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 00, Title set: 05, Filesize:   168 MBs
 </pre>
 
-==== dvd_info --video ====
+== dvd_info --video ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
@@ -149,7 +147,7 @@ Track: 20, Length: 00:04:23.533, Chapters: 02, Cells: 02, Audio streams: 01, Sub
         Video format: NTSC, Aspect ratio: 16:9, Width: 720, Height: 480, FPS: 29.97, Display format: Letterbox
 </pre>
 
-==== dvd_info --audio ====
+== dvd_info --audio ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
@@ -201,7 +199,7 @@ Track: 20, Length: 00:04:23.533, Chapters: 02, Cells: 02, Audio streams: 01, Sub
         Audio: 01, Language: en, Codec: ac3, Channels: 2, Stream id: 0x80, Active: yes
 </pre>
 
-==== dvd_info --chapters ====
+== dvd_info --chapters ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
@@ -276,7 +274,7 @@ Track: 20, Length: 00:04:23.533, Chapters: 02, Cells: 02, Audio streams: 01, Sub
         Chapter: 02, Length: 00:00:00.500, First cell: 02, Last cell: 02, Filesize:     1 MBs
 </pre>
 
-==== dvd_info --subtitles ====
+== dvd_info --subtitles ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
@@ -334,7 +332,7 @@ Track: 19, Length: 00:27:26.333, Chapters: 08, Cells: 08, Audio streams: 01, Sub
 Track: 20, Length: 00:04:23.533, Chapters: 02, Cells: 02, Audio streams: 01, Subpictures: 00, Title set: 05, Filesize:   168 MBs
 </pre>
 
-==== dvd_info --cells ====
+== dvd_info --cells ==
 
 <pre>
 Disc title: BATMAN_BEYOND_SEASON_1_DISC_1
@@ -389,7 +387,7 @@ Track: 15, Length: 00:00:21.667, Chapters: 01, Cells: 01, Audio streams: 00, Sub
 Longest track: 06
 </pre>
 
-==== dvd_info --all ====
+== dvd_info --all ==
 
 <pre>
 Disc title: 'TEENAGE_MUTANT_NINJA_TURTLES', ID: '22c994ce893d541929117817002846ef', Tracks: 20, Longest track: 11
