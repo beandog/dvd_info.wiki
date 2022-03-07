@@ -2,6 +2,8 @@ The ''dvd_copy'' program will copy a track or track and specific chapters from a
 
 By default ''dvd_copy'' will copy the longest valid track, which can be overridden with the ''--track'' argument.
 
+See also ''man dvd_copy''
+
 == Usage ==
 
 <pre>
