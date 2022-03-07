@@ -1,10 +1,8 @@
-== dvd_copy ==
-
 The ''dvd_copy'' program will copy a track or track and specific chapters from a DVD to a filename, or to stdout.
 
-By default ''dvd_copy'' will copy the longest track, which can be overridden with the ''--track'' argument.
+By default ''dvd_copy'' will copy the longest valid track, which can be overridden with the ''--track'' argument.
 
-==== Usage ====
+== Usage ==
 
 <pre>
 Options:
@@ -16,7 +14,7 @@ Options:
 DVD path can be a device name, a single file, or directory
 </pre>
 
-==== Source ====
+== Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the default device of your operating system.
 
@@ -28,7 +26,7 @@ dvd_copy ~/Videos/DVD/
 dvd_copy D:\
 </pre>
 
-==== Track ====
+== Track ==
 
 You can specify the DVD track to copy using ''<nowiki>-t #</nowiki>'' argument.
 
@@ -36,7 +34,7 @@ By default, the longest track is copied.
 
 If you want to back up the entire DVD with all its tracks, see [[dvd_backup]].
 
-==== Format ====
+== Format ==
 
 The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container with MPEG2 video. These are commonly referred to as VOB files.
 
@@ -79,11 +77,11 @@ Format settings, picture structure       : Frame
 ...
 </pre>
 
-==== Audio / Video ====
+== Audio / Video ==
 
 dvd_copy will copy the content of the track including its video and all the audio streams within it.
 
-==== Chapters ====
+== Chapters ==
 
 dvd_copy by default will copy all the chapters on a track. You can specify chapters using ''<nowiki>-c #-#</nowiki>'' arguments.
 
@@ -93,13 +91,13 @@ An example, copy only the second through fifth chapters:
 dvd_copy -c 2-5
 </code>
 
-==== Subtitles ====
+== Subtitles ==
 
-dvd_copy does not copy the VobSub format subtitles, which are images that overlaid onto the video during playback by the media player software. These are a part of the DVD filesystem, and not the file itself.
+While the VobSub subtitles are part of the DVD stream, most players won't see them (none that I know of).
 
-Closed caption (cc) subtitles are present in the MPEG2 program stream, and as such is included in the file copied.
+Closed caption (cc) subtitles are present in the MPEG2 program stream, and as such is included in the file copied. They should be visible in a media player.
 
-==== Output Filename ====
+== Output Filename ==
 
 By default, dvd_copy will save the file to ''<nowiki>dvd_track_<track_number>.mpg</nowiki>''. The filename can be overriden using the ''-o'' argument:
 
@@ -107,7 +105,7 @@ By default, dvd_copy will save the file to ''<nowiki>dvd_track_<track_number>.mp
 dvd_copy -o my_dvd.mpg
 </pre>
 
-==== Dumping to stdout ====
+== Dumping to stdout ==
 
 You an use dvd_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to another application, like ffmpeg.
 
