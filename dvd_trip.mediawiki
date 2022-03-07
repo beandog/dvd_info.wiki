@@ -1,0 +1,61 @@
+dvd_trip is a small DVD ripper using [https://mpv.io/ libmpv] as its backend. It is intentionally light on features. If you need more advanced functionality, recommend to use [https://handbrake.fr/ HandBrake] instead, which comes with its own CLI ripper.
+
+== Usage ==
+
+<pre>
+dvd_trip [path] [options]
+
+  -o, --output <filename>       Save to filename (default: dvd_track_##.mkv)
+
+Track selection:
+  -t, --track <#>          	Encode selected track (default: longest)
+  -c, --chapter <#>[-#]         Encode chapter number or range (default: all)
+
+Language selection:
+      --alang <language>        Select audio language, two character code (default: first audio track)
+      --aid <#>                 Select audio track ID
+      --slang <language>	Select subtitles language, two character code (default: none)
+      --sid <#>                 Select subtitles track ID
+
+Encoding options:
+
+  -v, --vcodec <x264|x265|vpx>	Video codec (defaut: x265)
+  -q, --crf <#>			Video encoder CRF (default: use codec baseline)
+  -a, --acodec <aac|opus>	Audio codec (default: AAC)
+  -d, --detelecine		Detelecine video
+  -e, --deinterlace		Deinterlace video
+
+Defaults:
+
+By default, dvd_trip will encode source to HEVC video with AAC audio in a
+Matroska container. If an output filename is given with a different extension,
+it will use the default settings. for those instead. In each case, the default
+presets are used as selected by the codecs as well. Note that mpv must already
+be built with support for these codecs, or dvd_trip will quit.
+
+See the man page for more details.
+
+  .mkv - HEVC video, AAC audio
+  .mp4 - H.264 video, AAC audio
+  .webm - VPX9 video, Opus audio
+
+Other:
+  -h, --help                    Show this help text and exit
+      --version                 Show version info and exit
+
+DVD path can be a device name, a single file, or directory
+</pre>
+
+See also ''man dvd_trip''
+
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+
+<pre>
+dvd_info
+dvd_info /dev/sr1
+dvd_info dvd_video.iso
+dvd_info ~/Videos/DVD/
+dvd_info D:
+</pre>
