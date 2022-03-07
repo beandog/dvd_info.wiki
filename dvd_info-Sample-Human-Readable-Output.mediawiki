@@ -17,11 +17,9 @@ dvd_copy ~/Videos/DVD/
 
 ==== Track ====
 
-You can specify the DVD track to copy using ''<nowiki>-t #</nowiki>'' argument.
+You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' argument.
 
-By default, the longest track is copied.
-
-If you want to back up the entire DVD with all its tracks, see [[dvd_backup]].
+By default, all tracks are displayed.
 
 ==== dvd_info ====
 
