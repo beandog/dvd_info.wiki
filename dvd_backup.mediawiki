@@ -1,6 +1,6 @@
 Back up a DVD to the filesystem.
 
-==== Usage ====
+== Usage ==
 
 <pre>
 dvd_backup [path] [options]
@@ -13,17 +13,17 @@ Options:
 DVD path can be a device name, a single file, or a directory
 </pre>
 
-==== DVD Name ====
+== DVD Name ==
 
 By default, dvd_backup will create a directory with the UDF volume name as its main directory. You can get the volume name by running ''dvd_info --volume''.
 
 Override the directory using ''--name''.
 
-==== IFOs ====
+== IFOs ==
 
 If you only want to back up the DVD structure, and not the MPEG files (stored as .VOB), you can use ''--ifos''. This is helpful if you want to share the disc information with someone, generally for debugging use.
 
-==== Video Title Sets ====
+== Video Title Sets ==
 
 A video title set is a group of tracks.
 
