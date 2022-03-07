@@ -6,7 +6,7 @@ dvd_debug only takes the source as input.
 
 == Source ==
 
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
 
 <pre>
 dvd_info
