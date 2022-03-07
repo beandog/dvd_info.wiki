@@ -4,15 +4,28 @@ The ''dvd_copy'' program will copy a track or track and specific chapters from a
 
 By default ''dvd_copy'' will copy the longest track, which can be overridden with the ''--track'' argument.
 
+==== Usage ====
+
+<pre>
+Options:
+  -t, --track <number>     Copy selected track (default: longest)
+  -c, --chapter <#>[-#]    Copy chapter number or range (default: all)
+  -o, --output <filename>  Save to filename (default: dvd_track_##.mpg)
+      --output -           Write to stdout
+
+DVD path can be a device name, a single file, or directory
+</pre>
+
 ==== Source ====
 
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory.
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the default device of your operating system.
 
 <pre>
 dvd_copy
 dvd_copy /dev/sr1
 dvd_copy dvd_video.iso
 dvd_copy ~/Videos/DVD/
+dvd_copy D:\
 </pre>
 
 ==== Track ====
