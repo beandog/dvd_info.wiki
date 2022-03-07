@@ -9,1116 +9,1734 @@ Sample output:
 <pre>
 {
  "dvd": {
-  "title": "BATMAN_BEYOND_SEASON_1_DISC_1",
-  "side": 1,
-  "tracks": 15,
-  "longest track": 6,
-  "vmg id": "DVDVIDEO-VMG",
-  "video title sets": 4,
-  "dvdread id": "e2d45d63d4e26c9792ce5328224fc1fe"
+   "title": "TEENAGE_MUTANT_NINJA_TURTLES",
+   "side": 1,
+   "tracks": 20,
+   "longest track": 11,
+   "vmg id": "DVDVIDEO-VMG",
+   "video title sets": 5,
+   "dvdread id": "22c994ce893d541929117817002846ef"
  },
  "tracks": [
-  {
-   "track": 1,
-   "length": "00:21:59.500",
-   "msecs": 1319500,
-   "vts": 1,
-   "ttn": 1,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
-   },
-   "audio": [
-    {
+   {
      "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x81"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:59.000",
-     "msecs": 1319000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+     "length": "00:00:01.500",
+     "msecs": 1500,
+     "vts": 1,
+     "ttn": 1,
+     "ptts": 1,
+     "filesize": 415744,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Pan and Scan"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       },
+       {
+         "track": 2,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x81"
+       },
+       {
+         "track": 3,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x82"
+       },
+       {
+         "track": 4,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x83"
+       },
+       {
+         "track": 5,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x84"
+       },
+       {
+         "track": 6,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x85"
+       },
+       {
+         "track": 7,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x86"
+       },
+       {
+         "track": 8,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x87"
+       }
+     ],
+     "subtitles": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x20"
+       },
+       {
+         "track": 2,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x21"
+       },
+       {
+         "track": 3,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x22"
+       },
+       {
+         "track": 4,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x23"
+       },
+       {
+         "track": 5,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x24"
+       },
+       {
+         "track": 6,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x25"
+       },
+       {
+         "track": 7,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x26"
+       },
+       {
+         "track": 8,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x27"
+       },
+       {
+         "track": 9,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x28"
+       },
+       {
+         "track": 10,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x29"
+       },
+       {
+         "track": 11,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2a"
+       },
+       {
+         "track": 12,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2b"
+       },
+       {
+         "track": 13,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2c"
+       },
+       {
+         "track": 14,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2d"
+       },
+       {
+         "track": 15,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2e"
+       },
+       {
+         "track": 16,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x2f"
+       },
+       {
+         "track": 17,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x30"
+       },
+       {
+         "track": 18,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x31"
+       },
+       {
+         "track": 19,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x32"
+       },
+       {
+         "track": 20,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x33"
+       },
+       {
+         "track": 21,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x34"
+       },
+       {
+         "track": 22,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x35"
+       },
+       {
+         "track": 23,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x36"
+       },
+       {
+         "track": 24,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x37"
+       },
+       {
+         "track": 25,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x38"
+       },
+       {
+         "track": 26,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x39"
+       },
+       {
+         "track": 27,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3a"
+       },
+       {
+         "track": 28,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3b"
+       },
+       {
+         "track": 29,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3c"
+       },
+       {
+         "track": 30,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3d"
+       },
+       {
+         "track": 31,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3e"
+       },
+       {
+         "track": 32,
+         "active": 1,
+         "lang code": "en",
+         "stream id": "0x3f"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:00:01.500",
+         "msecs": 1500,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 415744
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:59.000",
-     "msecs": 1319000,
-     "first sector": 3744,
-     "last sector": 465115
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 909502,
-     "last sector": 909505
-    }
-   ]
-  },
-  {
-   "track": 2,
-   "length": "00:21:11.500",
-   "msecs": 1271500,
-   "vts": 1,
-   "ttn": 2,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:00:01.500",
+         "msecs": 1500,
+         "first sector": 0,
+         "last sector": 203,
+         "filesize:": 415744
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    },
-    {
+   {
      "track": 2,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x81"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:11.000",
-     "msecs": 1271000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
      "length": "00:00:00.500",
      "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+     "vts": 2,
+     "ttn": 1,
+     "ptts": 1,
+     "filesize": 6144,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "4:3",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": ""
+     },     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:11.000",
-     "msecs": 1271000,
-     "first sector": 465116,
-     "last sector": 909501
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 909502,
-     "last sector": 909505
-    }
-   ]
-  },
-  {
-   "track": 3,
-   "length": "00:21:59.500",
-   "msecs": 1319500,
-   "vts": 1,
-   "ttn": 3,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x81"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:59.000",
-     "msecs": 1319000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+   {
+     "track": 3,
+     "length": "00:22:41.133",
+     "msecs": 1361133,
+     "vts": 3,
+     "ttn": 1,
+     "ptts": 2,
+     "filesize": 978524160,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:40.633",
+         "msecs": 1360633,
+         "first cell": 1,
+         "last cell": 2,
+         "filesize": 978518016
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 3,
+         "last cell": 3,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:59.000",
-     "msecs": 1319000,
-     "first sector": 3744,
-     "last sector": 465115
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 909502,
-     "last sector": 909505
-    }
-   ]
-  },
-  {
-   "track": 4,
-   "length": "00:21:11.500",
-   "msecs": 1271500,
-   "vts": 1,
-   "ttn": 4,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:00:06.500",
+         "msecs": 6500,
+         "first sector": 0,
+         "last sector": 778,
+         "filesize:": 1593344
+       },
+       {
+         "cell": 2,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 779,
+         "last sector": 477793,
+         "filesize:": 976924672
+       },
+       {
+         "cell": 3,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x81"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:11.000",
-     "msecs": 1271000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+   {
+     "track": 4,
+     "length": "00:22:34.500",
+     "msecs": 1354500,
+     "vts": 3,
+     "ttn": 2,
+     "ptts": 2,
+     "filesize": 985366528,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:34.000",
+         "msecs": 1354000,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 985360384
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:11.000",
-     "msecs": 1271000,
-     "first sector": 465116,
-     "last sector": 909501
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 909502,
-     "last sector": 909505
-    }
-   ]
-  },
-  {
-   "track": 5,
-   "length": "00:00:12.000",
-   "msecs": 12000,
-   "vts": 1,
-   "ttn": 5,
-   "cells": 1,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:22:34.000",
+         "msecs": 1354000,
+         "first sector": 477794,
+         "last sector": 958927,
+         "filesize:": 985360384
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x81"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:00:12.000",
-     "msecs": 12000,
-     "first cell": 1,
-     "last cell": 1
-    }
-   ],
+   {
+     "track": 5,
+     "length": "00:22:34.667",
+     "msecs": 1354667,
+     "vts": 3,
+     "ttn": 3,
+     "ptts": 2,
+     "filesize": 978466816,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:34.166",
+         "msecs": 1354166,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 978460672
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:12.000",
-     "msecs": 12000,
-     "first sector": 0,
-     "last sector": 3743
-    }
-   ]
-  },
-  {
-   "track": 6,
-   "length": "01:44:49.734",
-   "msecs": 6289734,
-   "vts": 2,
-   "ttn": 1,
-   "cells": 8,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:22:34.166",
+         "msecs": 1354166,
+         "first sector": 958928,
+         "last sector": 1436692,
+         "filesize:": 978460672
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:34.534",
-     "msecs": 1294534,
-     "first cell": 1,
-     "last cell": 2
-    },
-    {
-     "chapter": 2,
-     "length": "00:20:27.700",
-     "msecs": 1227700,
-     "first cell": 3,
-     "last cell": 4
-    },
-    {
-     "chapter": 3,
-     "length": "00:21:20.000",
-     "msecs": 1280000,
-     "first cell": 5,
-     "last cell": 5
-    },
-    {
-     "chapter": 4,
-     "length": "00:20:42.000",
-     "msecs": 1242000,
-     "first cell": 6,
-     "last cell": 6
-    },
-    {
-     "chapter": 5,
-     "length": "00:20:45.000",
-     "msecs": 1245000,
-     "first cell": 7,
-     "last cell": 7
-    },
-    {
-     "chapter": 6,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 8,
-     "last cell": 8
-    }
-   ],
+   {
+     "track": 6,
+     "length": "00:22:34.700",
+     "msecs": 1354700,
+     "vts": 3,
+     "ttn": 4,
+     "ptts": 2,
+     "filesize": 978655232,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:34.200",
+         "msecs": 1354200,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 978649088
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:04.700",
-     "msecs": 4700,
-     "first sector": 0,
-     "last sector": 1576
-    },
-    {
-     "cell": 2,
-     "length": "00:21:29.834",
-     "msecs": 1289834,
-     "first sector": 1577,
-     "last sector": 437169
-    },
-    {
-     "cell": 3,
-     "length": "00:00:04.700",
-     "msecs": 4700,
-     "first sector": 437170,
-     "last sector": 438746
-    },
-    {
-     "cell": 4,
-     "length": "00:20:23.000",
-     "msecs": 1223000,
-     "first sector": 438747,
-     "last sector": 851223
-    },
-    {
-     "cell": 5,
-     "length": "00:21:20.000",
-     "msecs": 1280000,
-     "first sector": 851224,
-     "last sector": 1282812
-    },
-    {
-     "cell": 6,
-     "length": "00:20:42.000",
-     "msecs": 1242000,
-     "first sector": 1282813,
-     "last sector": 1701894
-    },
-    {
-     "cell": 7,
-     "length": "00:20:45.000",
-     "msecs": 1245000,
-     "first sector": 1701895,
-     "last sector": 2121517
-    },
-    {
-     "cell": 8,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 7,
-   "length": "00:21:16.667",
-   "msecs": 1276667,
-   "vts": 2,
-   "ttn": 2,
-   "cells": 1,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:22:34.200",
+         "msecs": 1354200,
+         "first sector": 1436693,
+         "last sector": 1914549,
+         "filesize:": 978649088
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:16.667",
-     "msecs": 1276667,
-     "first cell": 1,
-     "last cell": 1
-    }
-   ],
+   {
+     "track": 7,
+     "length": "00:22:34.633",
+     "msecs": 1354633,
+     "vts": 3,
+     "ttn": 5,
+     "ptts": 2,
+     "filesize": 981108736,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 981102592
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:16.667",
-     "msecs": 1276667,
-     "first sector": 2121518,
-     "last sector": 2552644
-    }
-   ]
-  },
-  {
-   "track": 8,
-   "length": "00:21:35.033",
-   "msecs": 1295033,
-   "vts": 2,
-   "ttn": 3,
-   "cells": 3,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 1914550,
+         "last sector": 2393604,
+         "filesize:": 981102592
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:34.534",
-     "msecs": 1294534,
-     "first cell": 1,
-     "last cell": 2
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 3,
-     "last cell": 3
-    }
-   ],
+   {
+     "track": 8,
+     "length": "00:24:19.533",
+     "msecs": 1459533,
+     "vts": 3,
+     "ttn": 6,
+     "ptts": 2,
+     "filesize": 1052542976,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:24:19.033",
+         "msecs": 1459033,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 1052536832
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:04.700",
-     "msecs": 4700,
-     "first sector": 0,
-     "last sector": 1576
-    },
-    {
-     "cell": 2,
-     "length": "00:21:29.834",
-     "msecs": 1289834,
-     "first sector": 1577,
-     "last sector": 437169
-    },
-    {
-     "cell": 3,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 9,
-   "length": "00:20:28.200",
-   "msecs": 1228200,
-   "vts": 2,
-   "ttn": 4,
-   "cells": 3,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:24:19.033",
+         "msecs": 1459033,
+         "first sector": 2393605,
+         "last sector": 2907539,
+         "filesize:": 1052536832
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:20:27.700",
-     "msecs": 1227700,
-     "first cell": 1,
-     "last cell": 2
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 3,
-     "last cell": 3
-    }
-   ],
+   {
+     "track": 9,
+     "length": "00:22:34.633",
+     "msecs": 1354633,
+     "vts": 3,
+     "ttn": 7,
+     "ptts": 2,
+     "filesize": 988510208,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 988504064
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:04.700",
-     "msecs": 4700,
-     "first sector": 437170,
-     "last sector": 438746
-    },
-    {
-     "cell": 2,
-     "length": "00:20:23.000",
-     "msecs": 1223000,
-     "first sector": 438747,
-     "last sector": 851223
-    },
-    {
-     "cell": 3,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 10,
-   "length": "00:21:20.500",
-   "msecs": 1280500,
-   "vts": 2,
-   "ttn": 5,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 2907540,
+         "last sector": 3390208,
+         "filesize:": 988504064
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:20.000",
-     "msecs": 1280000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
+   {
+     "track": 10,
      "length": "00:00:00.500",
      "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+     "vts": 3,
+     "ttn": 8,
+     "ptts": 1,
+     "filesize": 6144,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:20.000",
-     "msecs": 1280000,
-     "first sector": 851224,
-     "last sector": 1282812
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 11,
-   "length": "00:20:42.500",
-   "msecs": 1242500,
-   "vts": 2,
-   "ttn": 6,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:20:42.000",
-     "msecs": 1242000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+   {
+     "track": 11,
+     "length": "02:39:50.800",
+     "msecs": 9590800,
+     "vts": 3,
+     "ttn": 9,
+     "ptts": 8,
+     "filesize": 6943137792,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 6,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:22:40.633",
+         "msecs": 1360633,
+         "first cell": 1,
+         "last cell": 2,
+         "filesize": 978518016
+       },
+       {
+         "chapter": 2,
+         "length": "00:22:34.000",
+         "msecs": 1354000,
+         "first cell": 3,
+         "last cell": 3,
+         "filesize": 985360384
+       },
+       {
+         "chapter": 3,
+         "length": "00:22:34.166",
+         "msecs": 1354166,
+         "first cell": 4,
+         "last cell": 4,
+         "filesize": 978460672
+       },
+       {
+         "chapter": 4,
+         "length": "00:22:34.200",
+         "msecs": 1354200,
+         "first cell": 5,
+         "last cell": 5,
+         "filesize": 978649088
+       },
+       {
+         "chapter": 5,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first cell": 6,
+         "last cell": 6,
+         "filesize": 981102592
+       },
+       {
+         "chapter": 6,
+         "length": "00:24:19.033",
+         "msecs": 1459033,
+         "first cell": 7,
+         "last cell": 7,
+         "filesize": 1052536832
+       },
+       {
+         "chapter": 7,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first cell": 8,
+         "last cell": 8,
+         "filesize": 988504064
+       },
+       {
+         "chapter": 8,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 9,
+         "last cell": 9,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:20:42.000",
-     "msecs": 1242000,
-     "first sector": 1282813,
-     "last sector": 1701894
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 12,
-   "length": "00:20:45.500",
-   "msecs": 1245500,
-   "vts": 2,
-   "ttn": 7,
-   "cells": 2,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:00:06.500",
+         "msecs": 6500,
+         "first sector": 0,
+         "last sector": 778,
+         "filesize:": 1593344
+       },
+       {
+         "cell": 2,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 779,
+         "last sector": 477793,
+         "filesize:": 976924672
+       },
+       {
+         "cell": 3,
+         "length": "00:22:34.000",
+         "msecs": 1354000,
+         "first sector": 477794,
+         "last sector": 958927,
+         "filesize:": 985360384
+       },
+       {
+         "cell": 4,
+         "length": "00:22:34.166",
+         "msecs": 1354166,
+         "first sector": 958928,
+         "last sector": 1436692,
+         "filesize:": 978460672
+       },
+       {
+         "cell": 5,
+         "length": "00:22:34.200",
+         "msecs": 1354200,
+         "first sector": 1436693,
+         "last sector": 1914549,
+         "filesize:": 978649088
+       },
+       {
+         "cell": 6,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 1914550,
+         "last sector": 2393604,
+         "filesize:": 981102592
+       },
+       {
+         "cell": 7,
+         "length": "00:24:19.033",
+         "msecs": 1459033,
+         "first sector": 2393605,
+         "last sector": 2907539,
+         "filesize:": 1052536832
+       },
+       {
+         "cell": 8,
+         "length": "00:22:34.133",
+         "msecs": 1354133,
+         "first sector": 2907540,
+         "last sector": 3390208,
+         "filesize:": 988504064
+       },
+       {
+         "cell": 9,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 3390209,
+         "last sector": 3390212,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:20:45.000",
-     "msecs": 1245000,
-     "first cell": 1,
-     "last cell": 1
-    },
-    {
-     "chapter": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first cell": 2,
-     "last cell": 2
-    }
-   ],
+   {
+     "track": 12,
+     "length": "00:01:23.433",
+     "msecs": 83433,
+     "vts": 4,
+     "ttn": 1,
+     "ptts": 2,
+     "filesize": 55058432,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:01:22.934",
+         "msecs": 82934,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 55052288
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:20:45.000",
-     "msecs": 1245000,
-     "first sector": 1701895,
-     "last sector": 2121517
-    },
-    {
-     "cell": 2,
-     "length": "00:00:00.500",
-     "msecs": 500,
-     "first sector": 2552645,
-     "last sector": 2552648
-    }
-   ]
-  },
-  {
-   "track": 13,
-   "length": "00:21:16.667",
-   "msecs": 1276667,
-   "vts": 2,
-   "ttn": 8,
-   "cells": 1,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:01:22.934",
+         "msecs": 82934,
+         "first sector": 0,
+         "last sector": 26881,
+         "filesize:": 55052288
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 26882,
+         "last sector": 26885,
+         "filesize:": 6144
+       }
+     ]
    },
-   "audio": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "en",
-     "codec": "ac3",
-     "channels": 2,
-     "stream id": "0x80"
-    }
-   ],
-   "subtitles": [
-    {
-     "track": 1,
-     "active": 1,
-     "lang code": "fr",
-     "stream id": "0x20"
-    },
-    {
-     "track": 2,
-     "active": 1,
-     "lang code": "es",
-     "stream id": "0x21"
-    }
-   ],
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:21:16.667",
-     "msecs": 1276667,
-     "first cell": 1,
-     "last cell": 1
-    }
-   ],
+   {
+     "track": 13,
+     "length": "00:03:21.233",
+     "msecs": 201233,
+     "vts": 5,
+     "ttn": 1,
+     "ptts": 2,
+     "filesize": 133947392,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:20.734",
+         "msecs": 200734,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 133941248
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:21:16.667",
-     "msecs": 1276667,
-     "first sector": 2121518,
-     "last sector": 2552644
-    }
-   ]
-  },
-  {
-   "track": 14,
-   "length": "00:00:12.000",
-   "msecs": 12000,
-   "vts": 3,
-   "ttn": 1,
-   "cells": 1,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:03:20.734",
+         "msecs": 200734,
+         "first sector": 4,
+         "last sector": 65405,
+         "filesize:": 133941248
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
    },
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:00:12.000",
-     "msecs": 12000,
-     "first cell": 1,
-     "last cell": 1
-    }
-   ],
+   {
+     "track": 14,
+     "length": "00:03:16.000",
+     "msecs": 196000,
+     "vts": 5,
+     "ttn": 2,
+     "ptts": 2,
+     "filesize": 130746368,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:15.500",
+         "msecs": 195500,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 130740224
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:12.000",
-     "msecs": 12000,
-     "first sector": 0,
-     "last sector": 4072
-    }
-   ]
-  },
-  {
-   "track": 15,
-   "length": "00:00:21.667",
-   "msecs": 21667,
-   "vts": 4,
-   "ttn": 1,
-   "cells": 1,
-   "video": {
-    "codec": "MPEG2",
-    "format": "NTSC",
-    "aspect ratio": "4:3",
-    "width": 720,
-    "height": 480,
-    "angles": 1,
-    "fps": "29.97"
+       {
+         "cell": 1,
+         "length": "00:03:15.500",
+         "msecs": 195500,
+         "first sector": 65406,
+         "last sector": 129244,
+         "filesize:": 130740224
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
    },
-   "chapters": [
-    {
-     "chapter": 1,
-     "length": "00:00:21.667",
-     "msecs": 21667,
-     "first cell": 1,
-     "last cell": 1
-    }
-   ],
+   {
+     "track": 15,
+     "length": "00:03:42.900",
+     "msecs": 222900,
+     "vts": 5,
+     "ttn": 3,
+     "ptts": 2,
+     "filesize": 148633600,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:42.400",
+         "msecs": 222400,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 148627456
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
    "cells": [
-    {
-     "cell": 1,
-     "length": "00:00:21.667",
-     "msecs": 21667,
-     "first sector": 0,
-     "last sector": 7379
-    }
-   ]
-  }
+       {
+         "cell": 1,
+         "length": "00:03:42.400",
+         "msecs": 222400,
+         "first sector": 129245,
+         "last sector": 201817,
+         "filesize:": 148627456
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   },
+   {
+     "track": 16,
+     "length": "00:03:39.200",
+     "msecs": 219200,
+     "vts": 5,
+     "ttn": 4,
+     "ptts": 2,
+     "filesize": 146028544,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:38.700",
+         "msecs": 218700,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 146022400
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
+   "cells": [
+       {
+         "cell": 1,
+         "length": "00:03:38.700",
+         "msecs": 218700,
+         "first sector": 201818,
+         "last sector": 273118,
+         "filesize:": 146022400
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   },
+   {
+     "track": 17,
+     "length": "00:05:22.967",
+     "msecs": 322967,
+     "vts": 5,
+     "ttn": 5,
+     "ptts": 2,
+     "filesize": 214042624,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:05:22.467",
+         "msecs": 322467,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 214036480
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
+   "cells": [
+       {
+         "cell": 1,
+         "length": "00:05:22.467",
+         "msecs": 322467,
+         "first sector": 273119,
+         "last sector": 377629,
+         "filesize:": 214036480
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   },
+   {
+     "track": 18,
+     "length": "00:03:43.500",
+     "msecs": 223500,
+     "vts": 5,
+     "ttn": 6,
+     "ptts": 2,
+     "filesize": 149231616,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:43.000",
+         "msecs": 223000,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 149225472
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
+   "cells": [
+       {
+         "cell": 1,
+         "length": "00:03:43.000",
+         "msecs": 223000,
+         "first sector": 377630,
+         "last sector": 450494,
+         "filesize:": 149225472
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   },
+   {
+     "track": 19,
+     "length": "00:27:26.333",
+     "msecs": 1646333,
+     "vts": 5,
+     "ttn": 7,
+     "ptts": 8,
+     "filesize": 1098164224,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:03:20.734",
+         "msecs": 200734,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 133941248
+       },
+       {
+         "chapter": 2,
+         "length": "00:03:15.500",
+         "msecs": 195500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 130740224
+       },
+       {
+         "chapter": 3,
+         "length": "00:03:42.400",
+         "msecs": 222400,
+         "first cell": 3,
+         "last cell": 3,
+         "filesize": 148627456
+       },
+       {
+         "chapter": 4,
+         "length": "00:03:38.700",
+         "msecs": 218700,
+         "first cell": 4,
+         "last cell": 4,
+         "filesize": 146022400
+       },
+       {
+         "chapter": 5,
+         "length": "00:05:22.467",
+         "msecs": 322467,
+         "first cell": 5,
+         "last cell": 5,
+         "filesize": 214036480
+       },
+       {
+         "chapter": 6,
+         "length": "00:03:43.000",
+         "msecs": 223000,
+         "first cell": 6,
+         "last cell": 6,
+         "filesize": 149225472
+       },
+       {
+         "chapter": 7,
+         "length": "00:04:23.033",
+         "msecs": 263033,
+         "first cell": 7,
+         "last cell": 7,
+         "filesize": 175564800
+       },
+       {
+         "chapter": 8,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 8,
+         "last cell": 8,
+         "filesize": 6144
+       }
+     ],
+   "cells": [
+       {
+         "cell": 1,
+         "length": "00:03:20.734",
+         "msecs": 200734,
+         "first sector": 4,
+         "last sector": 65405,
+         "filesize:": 133941248
+       },
+       {
+         "cell": 2,
+         "length": "00:03:15.500",
+         "msecs": 195500,
+         "first sector": 65406,
+         "last sector": 129244,
+         "filesize:": 130740224
+       },
+       {
+         "cell": 3,
+         "length": "00:03:42.400",
+         "msecs": 222400,
+         "first sector": 129245,
+         "last sector": 201817,
+         "filesize:": 148627456
+       },
+       {
+         "cell": 4,
+         "length": "00:03:38.700",
+         "msecs": 218700,
+         "first sector": 201818,
+         "last sector": 273118,
+         "filesize:": 146022400
+       },
+       {
+         "cell": 5,
+         "length": "00:05:22.467",
+         "msecs": 322467,
+         "first sector": 273119,
+         "last sector": 377629,
+         "filesize:": 214036480
+       },
+       {
+         "cell": 6,
+         "length": "00:03:43.000",
+         "msecs": 223000,
+         "first sector": 377630,
+         "last sector": 450494,
+         "filesize:": 149225472
+       },
+       {
+         "cell": 7,
+         "length": "00:04:23.033",
+         "msecs": 263033,
+         "first sector": 450495,
+         "last sector": 536220,
+         "filesize:": 175564800
+       },
+       {
+         "cell": 8,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   },
+   {
+     "track": 20,
+     "length": "00:04:23.533",
+     "msecs": 263533,
+     "vts": 5,
+     "ttn": 8,
+     "ptts": 2,
+     "filesize": 175570944,
+     "valid": "yes",
+     "video": {
+       "codec": "MPEG2",
+       "format": "NTSC",
+       "aspect ratio": "16:9",
+       "width": 720,
+       "height": 480,
+       "angles": 1,
+       "fps": "29.97",
+       "display format": "Letterbox"
+     },
+     "audio": [
+       {
+         "track": 1,
+         "active": 1,
+         "lang code": "en",
+         "codec": "ac3",
+         "channels": 2,
+         "stream id": "0x80"
+       }
+     ],
+     "chapters": [
+       {
+         "chapter": 1,
+         "length": "00:04:23.033",
+         "msecs": 263033,
+         "first cell": 1,
+         "last cell": 1,
+         "filesize": 175564800
+       },
+       {
+         "chapter": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first cell": 2,
+         "last cell": 2,
+         "filesize": 6144
+       }
+     ],
+   "cells": [
+       {
+         "cell": 1,
+         "length": "00:04:23.033",
+         "msecs": 263033,
+         "first sector": 450495,
+         "last sector": 536220,
+         "filesize:": 175564800
+       },
+       {
+         "cell": 2,
+         "length": "00:00:00.500",
+         "msecs": 500,
+         "first sector": 0,
+         "last sector": 3,
+         "filesize:": 6144
+       }
+     ]
+   }
  ]
 }
 </pre>
