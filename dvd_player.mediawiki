@@ -1,5 +1,7 @@
 dvd_player is a small DVD GUI player using [https://mpv.io/ libmpv] as its backend.
 
+dvd_info must be compiled using ''--with-libmpv''
+
 == Usage ==
 
 <pre>
@@ -22,12 +24,12 @@ See also ''man dvd_player''
 
 == Source ==
 
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
 
 <pre>
 dvd_info
 dvd_info /dev/sr1
 dvd_info dvd_video.iso
 dvd_info ~/Videos/DVD/
-dvd_info D:
+dvd_info D:\
 </pre>
