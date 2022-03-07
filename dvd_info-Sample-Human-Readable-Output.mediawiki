@@ -2,7 +2,7 @@
 
 [[dvd_info]] can display summary information about a track, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
 
-By default, dvd_info will display information about the longest track on the DVD. This can be overriden with the '''-t''' or '''--track''' option.
+By default, dvd_info will display information about all the tracks. This can be overriden with the '''-t''' or '''--track''' option.
 
 ==== Source ====
 
