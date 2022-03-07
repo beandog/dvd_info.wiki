@@ -4,6 +4,25 @@
 
 By default, dvd_info will display information about the longest track on the DVD. This can be overriden with the '''-t''' or '''--track''' option.
 
+==== Source ====
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. Depending on your operating system, it will guess the default DVD device name.
+
+<pre>
+dvd_copy
+dvd_copy /dev/sr1
+dvd_copy dvd_video.iso
+dvd_copy ~/Videos/DVD/
+</pre>
+
+==== Track ====
+
+You can specify the DVD track to copy using ''<nowiki>-t #</nowiki>'' argument.
+
+By default, the longest track is copied.
+
+If you want to back up the entire DVD with all its tracks, see [[dvd_backup]].
+
 ==== dvd_info ====
 
 <pre>
