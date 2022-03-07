@@ -17,9 +17,11 @@ dvd_copy ~/Videos/DVD/
 
 ==== Track ====
 
-You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' argument.
+You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' argument.
 
 By default, all tracks are displayed.
+
+You can display only the longest track by using ''<nowiki>-l</nowiki>'' or ''<nowiki>--longest</nowiki>''. 
 
 ==== dvd_info ====
 
