@@ -1,4 +1,4 @@
-== dvd_info / dvd_info / Sample Human-Readable Output ==
+== dvd_info: Sample Human-Readable Output ==
 
 [[dvd_info]] can display summary information about a track, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
 
@@ -21,7 +21,21 @@ You can specify the DVD track to view information about using ''<nowiki>-t #</no
 
 By default, all tracks are displayed.
 
-You can display only the longest track by using ''<nowiki>-l</nowiki>'' or ''<nowiki>--longest</nowiki>''. 
+You can display only the longest track by using ''<nowiki>-l</nowiki>'' or ''<nowiki>--longest</nowiki>''. Note that if there are two tracks of the same length, it will display the first one with that length.
+
+==== Narrowing Results ====
+
+You can also narrow the results by checking for specific features on a track.
+
+<pre>
+Narrow results:
+  -A, --has-audio       Track has audio streams
+  -S, --has-subtitles   Track has VobSub subtitles
+  -E, --seconds <secs>  Track has minimum number of seconds
+  -M, --minutes <mins>  Track has minimum number of minutes
+  -T, --vts <number>    Track is in video title set number
+  -L, --valid		Track is marked as valid
+</pre>
 
 ==== dvd_info ====
 
