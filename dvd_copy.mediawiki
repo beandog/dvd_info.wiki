@@ -1,4 +1,4 @@
-== dvd_info / dvd_copy ==
+== dvd_copy ==
 
 The ''dvd_copy'' program will copy a track or track and specific chapters from a DVD to a filename, or to stdout.
 
@@ -17,10 +17,9 @@ dvd_copy ~/Videos/DVD/
 
 ==== Format ====
 
-The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container with MPEG2 video. These are commonly referred to as VOB files. Either ''.vob'' or ''.mpg'' are applicable extension names.
+The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container with MPEG2 video. These are commonly referred to as VOB files.
 
 <pre>
-dvd_copy -o dvd_video.vob
 dvd_copy -o dvd_video.mpg
 </pre>
 
@@ -29,7 +28,7 @@ You can use a program like [http://ffmpeg.org/ ffprobe] or [https://mediaarea.ne
 ffprobe:
 
 <pre>
-Input #0, mpeg, from 'dvd_track_01.vob:':
+Input #0, mpeg, from 'dvd_track_01.mpg:':
   Duration: N/A, start: 0.280633, bitrate: N/A
     Stream #0:0[0x1bf]: Data: dvd_nav_packet
     Stream #0:1[0x1e0]: Video: mpeg2video (Main), yuv420p(tv, top first), 720x480 [SAR 8:9 DAR 4:3], Closed Captions, 29.97 fps, 29.97 tbr, 90k tbn, 59.94 tbc
@@ -40,7 +39,7 @@ mediainfo:
 
 <pre>
 General
-Complete name                            : dvd_track_13.vob
+Complete name                            : dvd_track_13.mpg
 Format                                   : MPEG-PS
 File size                                : 21.0 MiB
 Duration                                 : 33 s 634 ms
@@ -65,9 +64,9 @@ dvd_copy will copy the content of the track including its video and all the audi
 
 ==== Chapters ====
 
-dvd_copy by default will copy all the chapters on a track. This can be overridden using ''<nowiki>-c #-#</nowiki>'' arguments.
+dvd_copy by default will copy all the chapters on a track. You can specifiy chapters using ''<nowiki>-c #-#</nowiki>'' arguments.
 
-Copy the second through fifth chapters:
+An example, copy only the second through fifth chapters:
 
 <code>
 dvd_copy -c 2-5
@@ -81,15 +80,15 @@ Closed caption (cc) subtitles are present in the MPEG2 program stream, and as su
 
 ==== Output Filename ====
 
-By default, dvd_copy will save the file to ''<nowiki>dvd_track_<track_number>.vob</nowiki>''. The filename can be overriden using the ''-o'' argument:
+By default, dvd_copy will save the file to ''<nowiki>dvd_track_<track_number>.mpg</nowiki>''. The filename can be overriden using the ''-o'' argument:
 
 <pre>
-dvd_copy -o dvd_video.vob
+dvd_copy -o my_dvd.mpg
 </pre>
 
 ==== Dumping to stdout ====
 
-You an use dvd_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to a player.
+You an use dvd_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to another application, like ffmpeg.
 
 Simply pass the output filename as ''-''
 
