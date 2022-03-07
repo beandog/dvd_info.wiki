@@ -1,5 +1,3 @@
-== dvd_backup ==
-
 Back up a DVD to the filesystem.
 
 ==== Usage ====
