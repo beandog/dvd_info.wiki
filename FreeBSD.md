@@ -1,10 +1,9 @@
 You will need to install build dependencies first:
 
-* pkg install libdvdread libdvdcss pkgconf autoconf automake
+* pkg install libdvdread libdvdcss
 
-Then you can install as normal:
+Then you can configure and install as normal:
 
-* autoreconf
 * ./configure
 * make
 * make install
