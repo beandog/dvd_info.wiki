@@ -13,6 +13,10 @@ Programs include:
 * [[dvd_trip]] - a small DVD ripper using libmpv as backend
 * [[dvd_debug]] - display extensive information about a DVD
 
-----
+== Compatability ==
 
 dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]], and Cygwin.
+
+== Help ==
+
+If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/dvd_info/issues open a bug] here on GitHub.
