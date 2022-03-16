@@ -22,6 +22,12 @@ Options:
   -h, --help			Show this help text and exit
 </pre>
 
+== MPV Configuration ==
+
+Since dvd_player uses libmpv as its backend, it can also use its configuration syntax for playback. See mpv's documentation [https://mpv.io/manual/stable/#configuration-files here] for more details.
+
+Your configuration file is read from '''~/.config/dvd_player/mpv.conf'''
+
 == Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
