@@ -13,6 +13,16 @@ Programs include:
 * [[dvd_trip]] - a small DVD ripper using libmpv as backend
 * [[dvd_debug]] - display extensive information about a DVD
 
+== Building ==
+
+The two libraries that need to be installed for dvd_info to work is '''libdvdread''' and '''libdvdcss'''.
+
+You can use standard configure, make, make install scripts to build and install the program.
+
+If you want to build dvd_player and dvd_trip you will need '''libmpv''' (part of mpv) installed on your system. Then, pass the build option to configure.
+
+<pre>./configure --with-libmpv</pre>
+
 == Device Name ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
@@ -24,12 +34,6 @@ dvd_info dvd_video.iso
 dvd_info ~/Videos/DVD/
 dvd_info D:\
 </pre>
-
-== Building ==
-
-The two libraries that need to be installed for bluray_info to work is libbluray and libaacs.
-
-You can use standard configure, make, make install scripts to build and install the program.
 
 == Compatability ==
 
