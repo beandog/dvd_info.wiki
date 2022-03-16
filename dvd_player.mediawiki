@@ -22,8 +22,6 @@ Options:
   -h, --help			Show this help text and exit
 </pre>
 
-See also ''man dvd_player''
-
 == Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
