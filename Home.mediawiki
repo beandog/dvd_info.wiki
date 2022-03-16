@@ -25,6 +25,12 @@ dvd_info ~/Videos/DVD/
 dvd_info D:\
 </pre>
 
+== Building ==
+
+The two libraries that need to be installed for bluray_info to work is libbluray and libaacs.
+
+You can use standard configure, make, make install scripts to build and install the program.
+
 == Compatability ==
 
 dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]], and Cygwin.
