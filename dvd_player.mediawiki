@@ -2,6 +2,8 @@ dvd_player is a small DVD GUI player using [https://mpv.io/ libmpv] as its backe
 
 dvd_info must be compiled using ''--with-libmpv''
 
+See also ''man dvd_player''
+
 == Usage ==
 
 <pre>
