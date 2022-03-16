@@ -41,18 +41,6 @@ Other:
 
 DVD path can be a device name, a single file, or a directory</pre>
 
-== Source ==
-
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
-
-<pre>
-dvd_info
-dvd_info /dev/sr1
-dvd_info dvd_video.iso
-dvd_info ~/Videos/DVD/
-dvd_info D:
-</pre>
-
 == Track ==
 
 You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' argument.
@@ -63,7 +51,7 @@ You can display only the longest track by using ''<nowiki>-l</nowiki>'' or ''<no
 
 == JSON ==
 
-dvd_info can print disc information in JSON, for programming languages to use.
+dvd_info can print disc information in JSON, for programming languages to use. Use ''<nowiki>-j</nowiki>'' or ''<nowiki>--json</nowiki>'' as an option.
 
 == Matroska Chapters ==
 
