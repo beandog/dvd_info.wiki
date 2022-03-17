@@ -32,7 +32,7 @@ dvd_info
 dvd_info /dev/sr0
 dvd_info dvd_video.iso
 dvd_info ~/Videos/DVD/
-dvd_info D:\
+dvd_info D:
 </pre>
 
 == Compatability ==
