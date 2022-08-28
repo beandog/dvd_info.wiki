@@ -27,3 +27,10 @@ Options:
 Since dvd_player uses libmpv as its backend, it can also use its configuration syntax for playback. See mpv's documentation [https://mpv.io/manual/stable/#configuration-files here] for more details.
 
 Your configuration file is read from '''~/.config/dvd_player/mpv.conf'''
+
+Here's an example that would always play back in fullscreen, and save screenshots to PNG format:
+
+<pre>
+fullscreen
+screenshot-format=png
+</pre>
