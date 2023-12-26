@@ -9,7 +9,7 @@ Programs include:
 * [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status
 * [[dvd_backup]] - back up a DVD to the filesystem
 * [[dvd_player]] - a small DVD player using libmpv as backend
-* [[dvd_trip]] - a small DVD ripper using libmpv as backend
+* [[dvd_rip]] - a small DVD ripper using libmpv as backend
 * [[dvd_debug]] - display extensive information about a DVD
 
 == Building ==
