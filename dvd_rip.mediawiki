@@ -1,9 +1,9 @@
-dvd_trip is a small DVD ripper using [https://mpv.io/ libmpv] as its backend. It is intentionally light on features. If you need more advanced functionality, recommend to use [https://handbrake.fr/ HandBrake] instead, which comes with its own CLI ripper.
+dvd_rip is a small DVD ripper using [https://mpv.io/ libmpv] as its backend. It is intentionally light on features. If you need more advanced functionality, recommend to use [https://handbrake.fr/ HandBrake] instead, which comes with its own command-line ripper (HandBrakeCLI).
 
 == Usage ==
 
 <pre>
-dvd_trip [path] [options]
+dvd_rip [path] [options]
 
   -o, --output <filename>       Save to filename (default: dvd_track_##.mkv)
 
@@ -27,16 +27,12 @@ Encoding options:
 
 Defaults:
 
-By default, dvd_trip will encode source to HEVC video with AAC audio in a
-Matroska container. If an output filename is given with a different extension,
-it will use the default settings. for those instead. In each case, the default
-presets are used as selected by the codecs as well. Note that mpv must already
-be built with support for these codecs, or dvd_trip will quit.
+By default, dvd_rip will encode source to H.264 video with AAC audio in an MP4 container. If an output filename is given with a different extension, it will use the default settings. for those instead. In each case, the default presets are used as selected by the codecs as well. Note that mpv must already be built with support for these codecs, or dvd_rip will quit.
 
 See the man page for more details.
 
-  .mkv - HEVC video, AAC audio
   .mp4 - H.264 video, AAC audio
+  .mkv - HEVC video, AAC audio
   .webm - VPX9 video, Opus audio
 
 Other:
@@ -46,7 +42,7 @@ Other:
 DVD path can be a device name, a single file, or directory
 </pre>
 
-See also ''man dvd_trip''
+See also ''man dvd_rip''
 
 == Source ==
 
