@@ -34,3 +34,14 @@ Here's an example that would always play back in fullscreen, and save screenshot
 fullscreen
 screenshot-format=png
 </pre>
+
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
+
+<pre>
+dvd_player
+dvd_player /dev/sr0
+dvd_player dvd_video.iso
+dvd_player ~/Videos/DVD/
+</pre>
