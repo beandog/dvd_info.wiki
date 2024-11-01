@@ -25,7 +25,6 @@ dvd_copy
 dvd_copy /dev/sr1
 dvd_copy dvd_video.iso
 dvd_copy ~/Videos/DVD/
-dvd_copy D:\
 </pre>
 
 == Track ==
