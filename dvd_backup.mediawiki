@@ -24,7 +24,6 @@ dvd_info
 dvd_info /dev/sr1
 dvd_info dvd_video.iso
 dvd_info ~/Videos/DVD/
-dvd_info D:\
 </pre>
 
 == DVD Name ==
