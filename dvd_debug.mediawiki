@@ -9,9 +9,8 @@ dvd_debug only takes the source as input.
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
 
 <pre>
-dvd_info
-dvd_info /dev/sr1
-dvd_info dvd_video.iso
-dvd_info ~/Videos/DVD/
-dvd_info D:\
+dvd_debug
+dvd_debug /dev/sr1
+dvd_debug dvd_video.iso
+dvd_debug ~/Videos/DVD/
 </pre>
