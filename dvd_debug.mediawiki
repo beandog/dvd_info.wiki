@@ -10,7 +10,7 @@ The DVD source can be an optical disc in a drive, a device name, an image of the
 
 <pre>
 dvd_debug
-dvd_debug /dev/sr1
+dvd_debug /dev/sr0
 dvd_debug dvd_video.iso
 dvd_debug ~/Videos/DVD/
 </pre>
