@@ -19,11 +19,10 @@ Language selection:
 
 Encoding options:
 
-  -v, --vcodec <x264|x265|vpx>	Video codec (defaut: x265)
+  -v, --vcodec <x264|x265|vpx>	Video codec (defaut: x264)
   -q, --crf <#>			Video encoder CRF (default: use codec baseline)
   -a, --acodec <aac|opus>	Audio codec (default: AAC)
   -d, --detelecine		Detelecine video
-  -e, --deinterlace		Deinterlace video
 
 Defaults:
 
@@ -32,7 +31,7 @@ By default, dvd_rip will encode source to H.264 video with AAC audio in an MP4 c
 See the man page for more details.
 
   .mp4 - H.264 video, AAC audio
-  .mkv - HEVC video, AAC audio
+  .mkv - H.265 video, AAC audio
   .webm - VPX9 video, Opus audio
 
 Other:
@@ -49,9 +48,8 @@ See also ''man dvd_rip''
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
 <pre>
-dvd_info
-dvd_info /dev/sr1
-dvd_info dvd_video.iso
-dvd_info ~/Videos/DVD/
-dvd_info D:\
+dvd_rip
+dvd_rip /dev/sr1
+dvd_rip dvd_video.iso
+dvd_rip ~/Videos/DVD/
 </pre>
