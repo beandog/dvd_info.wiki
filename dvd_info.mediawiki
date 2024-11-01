@@ -101,3 +101,14 @@ Using ''--volume'' will display the UDF volume name. Note that this will only wo
 $ dvd_info --volume
 TEENAGE_MUTANT_NINJA_TURTLES
 </pre>
+
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+
+<pre>
+dvd_info
+dvd_info /dev/sr0
+dvd_info dvd_video.iso
+dvd_info ~/Videos/DVD/
+</pre>
