@@ -37,6 +37,10 @@ dvd_info ~/Videos/DVD/
 
 dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]].
 
+=== Gentoo ===
+
+You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_rip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' or '''dvd_rip''' will crash.
+
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/dvd_info/issues open a bug] here on GitHub.
