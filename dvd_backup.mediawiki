@@ -15,17 +15,6 @@ DVD path can be a device name, a single file, or a directory
 
 See also ''man dvd_backup''
 
-== Source ==
-
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
-
-<pre>
-dvd_info
-dvd_info /dev/sr1
-dvd_info dvd_video.iso
-dvd_info ~/Videos/DVD/
-</pre>
-
 == DVD Name ==
 
 By default, dvd_backup will create a directory with the UDF volume name as its main directory. You can get the volume name by running ''dvd_info --volume''.
@@ -57,3 +46,13 @@ You can see that the title set is 3, so back up that title set.
 $ dvd_copy -T 3
 </pre>
 
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the operating system's default DVD device.
+
+<pre>
+dvd_backup
+dvd_backup /dev/sr0
+dvd_backup dvd_video.iso
+dvd_backup ~/Videos/DVD/
+</pre>
