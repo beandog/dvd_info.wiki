@@ -38,3 +38,12 @@ done
 ==== OS Support ====
 
 Each OS has different access options to the optical drive hardware, and therefore not all options are supported on each. They can all detect if a tray is open or closed though, but not necessarily polling. GNU/Linux can track them all.
+
+== Source ==
+
+The DVD source can be a device name. With no argument, it use the operating system's default DVD device name.
+
+<pre>
+dvd_drive_status
+dvd_drive_status /dev/sr0
+</pre>
