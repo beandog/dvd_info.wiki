@@ -37,6 +37,8 @@ Other:
   -u, --volume		Display DVD UDF volume name only (for ISO or disc)
   -g, --xchap           Display title's chapter format for mkvmerge
   -h, --help            Display these help options
+  -y, --verbose         Display verbose output
+  -z, --debug           Display debug output
       --version         Display version
 
 DVD path can be a device name, a single file, or a directory</pre>
