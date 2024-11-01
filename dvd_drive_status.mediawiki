@@ -35,8 +35,6 @@ while true; do
 done
 </pre>
 
-Alternatively, you can use [[dvd_eject]] to close a tray and return control once it has finished polling.
-
 ==== OS Support ====
 
 Each OS has different access options to the optical drive hardware, and therefore not all options are supported on each. They can all detect if a tray is open or closed though, but not necessarily polling. GNU/Linux can track them all.
