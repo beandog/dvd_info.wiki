@@ -123,3 +123,14 @@ Or even re-encode it:
 <pre>
 dvd_copy -o - | ffmpeg -i - dvd_video.mp4
 </pre>
+
+== Source ==
+
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+
+<pre>
+dvd_copy
+dvd_copy /dev/sr0
+dvd_copy dvd_video.iso
+dvd_copy ~/Videos/DVD/
+</pre>
