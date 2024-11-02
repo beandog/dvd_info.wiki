@@ -62,8 +62,8 @@ I don't use Fedora myself, but I have tinkered with getting it set up to build.
 Here's what I got so far to build dvd_info:
 
 <pre>
-dnf group install "C Development Tools and Libraries" "Development Tools"
-dnf install libdvdread libdvdread-devel mpv-devel libvpx8 libopusenc
+sudo dnf group install "C Development Tools and Libraries" "Development Tools"
+sudo dnf install libdvdread libdvdread-devel mpv-devel libvpx8 libopusenc
 </pre>
 
 For libdvdcss, you need to install another repo from rpmfusion: https://rpmfusion.org/Configuration and then install libdvdcss
