@@ -55,7 +55,7 @@ To install libdvdcss support, you will have to configure it, since Ubuntu doesn'
 sudo dpkg-configure libdvd-pkg
 </pre>
 
-== Fedora ==
+=== Fedora ===
 
 I don't use Fedora myself, but I have tinkered with getting it set up to build.
 
