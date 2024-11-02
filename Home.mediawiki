@@ -63,7 +63,7 @@ Here's what I got so far to build dvd_info:
 
 <pre>
 sudo dnf group install "C Development Tools and Libraries" "Development Tools"
-sudo dnf install libdvdread libdvdread-devel mpv-devel libvpx8 libopusenc
+sudo dnf install libdvdread libdvdread-devel
 </pre>
 
 To build dvd_player and dvd_rip you'll need to run ''./configure --with-libmpv'' after installing these:
