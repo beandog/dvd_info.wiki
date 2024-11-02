@@ -69,7 +69,7 @@ sudo dnf install libdvdread libdvdread-devel mpv-devel libvpx8 libopusenc
 To build dvd_player and dvd_rip you'll need to pass ''--with-libmpv'' and install these:
 
 <pre>
-sudo dnf install mpv-devel libvpx8 libopusenc
+sudo dnf install mpv-devel libvpx libopusenc
 </pre>
 
 For libdvdcss, you need to install another repo from rpmfusion: https://rpmfusion.org/Configuration and then install libdvdcss
