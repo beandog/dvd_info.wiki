@@ -76,6 +76,7 @@ For libdvdcss, you need to install another repo from rpmfusion: https://rpmfusio
 
 <pre>
 sudo dnf install rpmfusion-free-release-tainted
+sudo dnf install libdvdcss
 </pre>
 
 == Help ==
