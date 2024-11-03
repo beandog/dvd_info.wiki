@@ -86,6 +86,21 @@ sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf install libx264 libx265
 </pre>
 
+=== Arch Linux ===
+
+Install build packages and multimedia dependencies:
+
+<code>
+pacman -S gcc pkgconf make autoconf automake libdvdread libdvdcss mpv
+</code>
+
+The autoconf scripts from git need to be updated for your OS, and then you can run configure and make like normal:
+
+<code>
+autoreconf -fi
+./configure --with-libmpv && make && sudo make install
+</code>
+
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/dvd_info/issues open a bug] here on GitHub.
