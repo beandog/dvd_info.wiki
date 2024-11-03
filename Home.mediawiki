@@ -41,6 +41,12 @@ dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]]. It 
 
 You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_rip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_rip will crash.
 
+You will need to add your user to the '''cdrom''' system group to access the DVD drive:
+
+<pre>
+sudo gpasswd -a steve cdrom
+</pre>
+
 === Ubuntu ===
 
 If you are installing dvd_info from source, these are the packages you'll need installed:
