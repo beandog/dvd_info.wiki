@@ -33,11 +33,11 @@ dvd_info dvd_video.iso
 dvd_info ~/Videos/DVD/
 </pre>
 
-= Compatability =
+= Installation =
 
 dvd_info has been tested on GNU/Linux, [[OpenBSD]], [[FreeBSD]], [[NetBSD]]. It is also written to work on Cygwin, but I have never had much luck getting libdvdcss installed. It works fine on unencrypted DVDs.
 
-=== Gentoo ===
+== Gentoo ==
 
 You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_rip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_rip will crash.
 
@@ -47,7 +47,7 @@ You will need to add your user to the '''cdrom''' system group to access the DVD
 sudo gpasswd -a steve cdrom
 </pre>
 
-=== Ubuntu ===
+== Ubuntu ==
 
 If you are installing dvd_info from source, these are the packages you'll need installed:
 
@@ -61,7 +61,7 @@ To install libdvdcss support, you will have to configure it, since Ubuntu doesn'
 sudo dpkg-configure libdvd-pkg
 </pre>
 
-=== Fedora ===
+== Fedora ==
 
 I don't use Fedora myself, but I have tinkered with getting it set up to build.
 
@@ -92,7 +92,7 @@ sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf install libx264 libx265
 </pre>
 
-=== Arch Linux ===
+== Arch Linux ==
 
 Install build packages and multimedia dependencies:
 
