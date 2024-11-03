@@ -79,6 +79,13 @@ sudo dnf install rpmfusion-free-release-tainted
 sudo dnf install libdvdcss
 </pre>
 
+To get x264 and x265 encoding support for dvd_rip, you need to swap out default ffmpeg:
+
+<pre>
+sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+sudo dnf install libx264 libx265
+</pre>
+
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/dvd_info/issues open a bug] here on GitHub.
