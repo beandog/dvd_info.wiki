@@ -61,6 +61,12 @@ To install libdvdcss support, you will have to configure it, since Ubuntu doesn'
 sudo dpkg-configure libdvd-pkg
 </pre>
 
+Standard install should work now:
+
+<pre>
+./configure --with-libmpv && make && sudo make install
+</pre>
+
 == Fedora ==
 
 I don't use Fedora myself, but I have tinkered with getting it set up to build.
@@ -90,6 +96,12 @@ To get x264 and x265 encoding support for dvd_rip, you need to swap out default 
 <pre>
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
 sudo dnf install libx264 libx265
+</pre>
+
+Standard install should work now:
+
+<pre>
+./configure --with-libmpv && make && sudo make install
 </pre>
 
 == Arch Linux ==
