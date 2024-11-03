@@ -79,7 +79,7 @@ sudo dnf install rpmfusion-free-release-tainted
 sudo dnf install libdvdcss
 </pre>
 
-To get x264 and x265 encoding support for dvd_rip, you need to swap out default ffmpeg and install the codecs:
+To get x264 and x265 encoding support for dvd_rip, you need to swap out default ffmpeg with the one from RPMFusion, and install the codecs:
 
 <pre>
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
