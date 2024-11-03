@@ -101,6 +101,12 @@ autoreconf -fi
 ./configure --with-libmpv && make && sudo make install
 </code>
 
+You will need to add your user to the optical group to access the DVD drive:
+
+<pre>
+sudo gpasswd -a steve optical
+</pre>
+
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/dvd_info/issues open a bug] here on GitHub.
