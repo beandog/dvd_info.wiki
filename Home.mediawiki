@@ -97,7 +97,7 @@ sudo dnf install libx264 libx265
 Install build packages and multimedia dependencies:
 
 <code>
-pacman -S gcc pkgconf make autoconf automake libdvdread libdvdcss mpv
+sudo pacman -S gcc pkgconf make autoconf automake libdvdread libdvdcss mpv
 </code>
 
 The autoconf scripts from git need to be updated for your OS, and then you can run configure and make like normal:
