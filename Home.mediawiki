@@ -73,6 +73,8 @@ Standard install should work now:
 ./configure --with-libmpv && make && sudo make install
 </pre>
 
+I don't use Ubuntu, so I don't know how to install libfdk-aac audio codec support. That means your only audio option will be opus. If someone wants to send me instructions, that'd be great.
+
 == Fedora ==
 
 I don't use Fedora myself, but I have tinkered with getting it set up to build.
