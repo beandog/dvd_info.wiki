@@ -61,6 +61,12 @@ If you are installing dvd_info from source, these are the packages you'll need i
 sudo apt install build-essential libdvd-pkg libmpv-dev libtool-bin
 </pre>
 
+If you want to install dvd_player and dvd_rip, you will need libmpv-dev and libvpx9 as well:
+
+<code>
+sudo apt install libmpv-dev libvpx9
+</code>
+
 To install libdvdcss support, you will have to configure it, since Ubuntu doesn't do so automatically:
 
 <pre>
@@ -73,7 +79,13 @@ Standard install should work now:
 ./configure --with-libmpv && make && sudo make install
 </pre>
 
-I don't use Ubuntu, so I don't know how to install libfdk-aac audio codec support. That means your only audio option will be opus. If someone wants to send me instructions, that'd be great.
+I don't use Ubuntu, so I'm not 100% sure how to install FDK AAC, x264, or x265. Therefore, you'll have to use VP8 or VP9 video codecs and Opus audio codec in either MKV or WebM container.
+
+For example:
+
+<code>
+dvd_rip -v vp8 -a opus -o video.mkv
+</code>
 
 == Fedora ==
 
