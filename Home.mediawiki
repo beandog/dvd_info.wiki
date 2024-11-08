@@ -18,9 +18,18 @@ The two libraries that need to be installed for dvd_info to work is '''libdvdrea
 
 You can use standard configure, make, make install scripts to build and install the program.
 
+<pre>
+./configure
+make
+sudo make install
+</pre>
+
 If you want to build dvd_player and dvd_trip you will need '''libmpv''' (part of mpv) installed on your system. Then, pass the build option to configure.
 
-<pre>./configure --with-libmpv</pre>
+<pre>./configure --with-libmpv
+make
+sudo make install
+</pre>
 
 == Device Name ==
 
@@ -35,7 +44,7 @@ dvd_info ~/Videos/DVD/
 
 = Installation =
 
-dvd_info has been tested on Linux and FreeBSD. It is also written to work on Cygwin, but I have never had much luck getting libdvdcss installed. It works fine on unencrypted DVDs.
+dvd_info has been tested on Linux and FreeBSD. It is also written to work on Cygwin, but I have never had much luck getting libdvdcss installed. It works fine on unencrypted DVDs. It also builds with both gcc and clang just fine.
 
 == Gentoo ==
 
