@@ -6,7 +6,7 @@ Programs include:
 
 * [[dvd_info]] - display information about a DVD in human-readable, JSON, or OGM chapter formats.
 * [[dvd_copy]] - copy tracks, chapters, from a DVD to a file or stdout
-* [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status
+* [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status (Linux only)
 * [[dvd_backup]] - back up a DVD to the filesystem
 * [[dvd_player]] - a small DVD player using libmpv as backend
 * [[dvd_rip]] - a small DVD ripper using libmpv as backend
