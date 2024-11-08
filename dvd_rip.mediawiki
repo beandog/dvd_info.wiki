@@ -19,10 +19,10 @@ Language selection:
 
 Encoding options:
 
-  -v, --vcodec <x264|x265|vpx>	Video codec (defaut: x264)
-  -q, --crf <#>			Video encoder CRF (default: use codec baseline)
-  -a, --acodec <aac|opus>	Audio codec (default: AAC)
-  -d, --detelecine		Detelecine video
+  -v, --vcodec <x264|x265|vp8|vp9> Video codec (defaut: x264)
+  -q, --crf <#>			Video encoder CRF (default: use high quality)
+  -a, --acodec <aac|opus>	Audio codec (default: Opus)
+  -D, --no-detelecine		Do not detelecine video
 
 Defaults:
 
@@ -31,8 +31,8 @@ By default, dvd_rip will encode source to H.264 video with AAC audio in an MP4 c
 See the man page for more details.
 
   .mp4 - H.264 video, AAC audio
-  .mkv - H.265 video, AAC audio
-  .webm - VPX9 video, Opus audio
+  .mkv - H.264 video, AAC audio
+  .webm - VP8 video, Opus audio
 
 Other:
   -h, --help                    Show this help text and exit
