@@ -145,7 +145,7 @@ You will need to add your user to the optical group to access the DVD drive:
 sudo gpasswd -a steve optical
 </pre>
 
-== FreeBSD+=
+== FreeBSD ==
 
 I don't run FreeBSD myself, but the code is ported to use it, and it runs and is tested on 14.1-RELEASE.
 
