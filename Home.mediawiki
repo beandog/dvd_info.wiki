@@ -85,7 +85,9 @@ sudo dpkg-configure libdvd-pkg
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv && make && sudo make install
+./configure --with-libmpv
+make
+sudo make install
 </pre>
 
 I don't use Ubuntu, so I'm not 100% sure how to install FDK AAC, x264, or x265. Therefore, you'll have to use VP8 or VP9 video codecs and Opus audio codec in either MKV or WebM container.
@@ -130,7 +132,9 @@ sudo dnf install libx264 libx265
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv && make && sudo make install
+./configure --with-libmpv
+make
+sudo make install
 </pre>
 
 == Arch Linux ==
@@ -145,7 +149,9 @@ The autoconf scripts from git need to be updated for your OS, and then you can r
 
 <code>
 autoreconf -fi
-./configure --with-libmpv && make && sudo make install
+./configure --with-libmpv
+make
+sudo make install
 </code>
 
 You will need to add your user to the optical group to access the DVD drive:
