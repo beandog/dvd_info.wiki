@@ -90,7 +90,7 @@ make
 sudo make install
 </pre>
 
-I don't use Ubuntu, so I'm not 100% sure how to install FDK AAC, x264, or x265. Therefore, you'll have to use VP8 or VP9 video codecs and Opus audio codec in either MKV or WebM container.
+I don't use Ubuntu, so I'm not 100% sure how to install x264 or x265. Therefore, you'll have to use VP8 or VP9 video codecs and Opus audio codec in either MKV or WebM container by default.
 
 For example:
 
