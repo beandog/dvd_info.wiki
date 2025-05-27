@@ -15,7 +15,7 @@ Programs include:
 
 == Building ==
 
-The two libraries that need to be installed for dvd_info to work is '''libdvdread''' and '''libdvdcss'''.
+The two libraries that need to be installed for dvd_info to work are '''libdvdread''' and '''libdvdcss'''.
 
 You can use standard configure, make, make install scripts to build and install the program.
 
@@ -45,22 +45,24 @@ dvd_info ~/Videos/DVD/
 
 = Installation =
 
-dvd_info has been tested on Linux and FreeBSD. It is also written to work on Cygwin, but I have never had much luck getting libdvdcss installed. It works fine on unencrypted DVDs. It also builds with both gcc and clang just fine.
+dvd_info has been tested on Linux, FreeBSD, Cygwin, and MSYS2. Building with gcc and clang are both supported.
 
 == Gentoo ==
 
-You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_rip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_rip will crash.
+You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_trip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_trip will crash.
 
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv && make && sudo make install
+./configure --with-libmpv
+make
+sudo make install
 </pre>
 
 You will need to add your user to the '''cdrom''' system group to access the DVD drive:
 
 <pre>
-sudo gpasswd -a steve cdrom
+sudo gpasswd -a beandog cdrom
 </pre>
 
 == Ubuntu ==
@@ -71,13 +73,13 @@ If you are installing dvd_info from source, these are the packages you'll need i
 sudo apt install build-essential libdvd-pkg libmpv-dev libtool-bin
 </pre>
 
-If you want to install dvd_player and dvd_rip, you will need libmpv-dev and libvpx9 as well:
+If you want to install dvd_player and dvd_trip, you will need libmpv-dev and libvpx9 as well:
 
 <code>
 sudo apt install libmpv-dev libvpx9
 </code>
 
-To install libdvdcss support, you will have to configure it, since Ubuntu doesn't do so automatically:
+To install libdvdcss support, you will have to set it up, since Ubuntu doesn't do it automatically:
 
 <pre>
 sudo dpkg-configure libdvd-pkg
@@ -96,7 +98,7 @@ I don't use Ubuntu, so I'm not 100% sure how to install x264 or x265. Therefore,
 For example:
 
 <code>
-dvd_rip -v vp8 -a opus -o video.mkv
+dvd_trip -v vp8 -a opus -o video.mkv
 </code>
 
 == Fedora ==
@@ -110,20 +112,20 @@ sudo dnf group install "C Development Tools and Libraries" "Development Tools"
 sudo dnf install libdvdread libdvdread-devel
 </pre>
 
-To build dvd_player and dvd_rip you'll need to run ''./configure --with-libmpv'' after installing these:
+To build dvd_player and dvd_trip you'll need to run ''./configure --with-libmpv'' after installing these:
 
 <pre>
 sudo dnf install mpv-devel libvpx libopusenc
 </pre>
 
-For libdvdcss, you need to install another repo from rpmfusion: https://rpmfusion.org/Configuration and then install libdvdcss
+For libdvdcss, you need to install another repo from rpmfusion: [https://rpmfusion.org/Configuration] and then install libdvdcss
 
 <pre>
 sudo dnf install rpmfusion-free-release-tainted
 sudo dnf install libdvdcss
 </pre>
 
-To get x264 and x265 encoding support for dvd_rip, you need to swap out default ffmpeg with the one from RPMFusion, and install the codecs:
+To get x264 and x265 encoding support for dvd_trip, you need to swap out default ffmpeg with the one from RPMFusion, and install the codecs:
 
 <pre>
 sudo dnf swap ffmpeg-free ffmpeg --allowerasing
@@ -158,27 +160,25 @@ sudo make install
 You will need to add your user to the optical group to access the DVD drive:
 
 <pre>
-sudo gpasswd -a steve optical
+sudo gpasswd -a beandog optical
 </pre>
 
 == FreeBSD ==
 
-I don't run FreeBSD myself, but the code is ported to use it, and it runs and is tested on 14.1-RELEASE.
-
-Here's how I set it up:
+Install build packages and multimedia dependencies:
 
 <pre>
 pkg install gcc libdvdread pkgconf mpv
 cd /usr/ports/multimedia/libdvdcss && make
 </pre>
 
-Your user must be in the 'operator' group. You can edit '/etc/group' and add your user there:
+Your user must be in the ''operator'' group. You can edit ''/etc/group'' and add your user there:
 
 <pre>
-operator:*:5:root,steve
+operator:*:5:root,beandog
 </pre>
 
-Default DVD device is /dev/cd0d, and dvd_info will automatically use that one, so you don't have to specify it.
+Default DVD device is ''/dev/cd0d'', and dvd_info will automatically use that one, so you don't have to specify it.
 
 == Help ==
 
