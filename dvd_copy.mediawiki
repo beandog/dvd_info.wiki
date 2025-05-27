@@ -4,18 +4,6 @@ By default ''dvd_copy'' will copy the longest valid track, which can be overridd
 
 See also ''man dvd_copy''
 
-== Usage ==
-
-<pre>
-Options:
-  -t, --track <number>     Copy selected track (default: longest)
-  -c, --chapter <#>[-#]    Copy chapter number or range (default: all)
-  -o, --output <filename>  Save to filename (default: dvd_track_##.mpg)
-      --output -           Write to stdout
-
-DVD path can be a device name, a single file, or directory
-</pre>
-
 == Source ==
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it will use the default device of your operating system.
@@ -37,7 +25,7 @@ If you want to back up the entire DVD with all its tracks, see [[dvd_backup]].
 
 == Format ==
 
-The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container with MPEG2 video. These are commonly referred to as VOB files.
+The format of the track copied is the same on the disc -- an MPEG2 transport stream container with MPEG2 video. The originals are commonly referred to as VOB files.
 
 <pre>
 dvd_copy -o dvd_video.mpg
@@ -123,6 +111,8 @@ Or even re-encode it:
 <pre>
 dvd_copy -o - | ffmpeg -i - dvd_video.mp4
 </pre>
+
+See also [[dvd_rip]] which is a wrapper around ffmpeg to rip DVDs using dvd_copy.
 
 == Source ==
 
