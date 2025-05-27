@@ -5,8 +5,8 @@ See also `man dvd_trip`
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
 <pre>
-dvd_rip
-dvd_rip /dev/sr0
-dvd_rip dvd_video.iso
-dvd_rip ~/Videos/DVD/
+dvd_trip
+dvd_trip /dev/sr0
+dvd_trip dvd_video.iso
+dvd_trip ~/Videos/DVD/
 </pre>
