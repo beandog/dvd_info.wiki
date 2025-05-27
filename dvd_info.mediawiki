@@ -6,43 +6,6 @@ By default, dvd_info will display information about all the tracks. This can be 
 
 See also ''man dvd_info''
 
-== Usage ==
-
-<pre>
-Usage: dvd_info [path] [options]
-
-Options:
-  -t, --track <number>  Limit to selected track (default: all tracks)
-  -j, --json            Display output in JSON format
-
-Detailed information:
-  -v, --video           Display video streams
-  -a, --audio           Display audio streams
-  -s, --subtitles       Display VobSub subtitles
-  -c, --chapters        Display chapters
-  -d, --cells           Display cells
-  -x, --all             Display all
-
-Narrow results:
-  -l, --longest		Track with the longest length
-  -A, --has-audio       Track has audio streams
-  -S, --has-subtitles   Track has VobSub subtitles
-  -E, --seconds <secs>  Track has minimum number of seconds
-  -M, --minutes <mins>  Track has minimum number of minutes
-  -T, --vts <number>    Track is in video title set number
-  -L, --valid		Track is marked as valid
-
-Other:
-  -i, --id		Display DVD ID only
-  -u, --volume		Display DVD UDF volume name only (for ISO or disc)
-  -g, --xchap           Display title's chapter format for mkvmerge
-  -h, --help            Display these help options
-  -y, --verbose         Display verbose output
-  -z, --debug           Display debug output
-      --version         Display version
-
-DVD path can be a device name, a single file, or a directory</pre>
-
 == Track ==
 
 You can specify the DVD track to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' argument.
@@ -57,9 +20,7 @@ dvd_info can print disc information in JSON, for programming languages to use. U
 
 == Matroska Chapters ==
 
-The [https://www.bunkus.org/videotools/ogmtools/ ogmtools] package includes a program called [https://www.bunkus.org/videotools/ogmtools/dvdxchap.1.html dvdxchap] which will output a list of chapters in a format that can then be used by [https://mkvtoolnix.download/doc/mkvmerge.html#mkvmerge.chapters mkvmerge] simple chapter format.
-
-[[dvd_info]] provides the same functionality, when the --xchap argument is passed. By default, dvd_info will display the longest track, and the track number can be overriden using the --track argument.
+[[dvd_info]] can export a chapters file that can be used with ''mkvmerge'' with the --xchap option.
 
 Sample output:
 
@@ -98,13 +59,13 @@ $ dvd_info --id
 Using ''--volume'' will display the UDF volume name. Note that this will only work on a complete filesystem, so either the disc directly or an image of the disc. A lot of volume titles will be similar, so it's not recommended to use this as a unique identifier.
 
 <pre>
-$ dvd_info --volume
+$ dvd_info --volume /dev/sr0
 TEENAGE_MUTANT_NINJA_TURTLES
 </pre>
 
 == Source ==
 
-The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
+The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it uses the operating system's default DVD device.
 
 <pre>
 dvd_info
