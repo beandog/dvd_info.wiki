@@ -2,8 +2,6 @@ dvd_trip is a small DVD ripper using [https://mpv.io/ libmpv] as its backend. It
 
 See also ''man dvd_trip''
 
-== Source ==
-
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
 <pre>
