@@ -1,4 +1,4 @@
-dvd_rip is DVD ripper shell script. It uses ''dvd_copy'' and pipes the output to ffmpeg for encoding.
+dvd_rip is DVD ripper shell script. It uses ''dvd_copy'' and pipes the output to [https://ffmpeg.org ffmpeg] for encoding.
 
 There is also [[dvd_trip]] which is another ripper, written in C and using libmpv.
 
