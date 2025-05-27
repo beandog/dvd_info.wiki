@@ -2,7 +2,7 @@ dvd_trip is a small DVD ripper using [https://mpv.io/ libmpv] as its backend. It
 
 There is also [[dvd_rip]] which is a bash script that is a wrapper around ''ffmpeg''.
 
-See also ''man dvd_trip''
+See ''dvd_trip'' man page for more details.
 
 The DVD source can be an optical disc in a drive, a device name, an image of the disc (ISO), or a directory. With no argument, it use the operating system's default DVD device.
 
