@@ -8,8 +8,9 @@ Programs include:
 * [[dvd_copy]] - copy tracks and chapters from a DVD to a file or stdout
 * [[dvd_drive_status]] - kernel-level access to a DVD drive to check its status (Linux only)
 * [[dvd_backup]] - back up a DVD to the filesystem
-* [[dvd_player]] - a small DVD player using libmpv as backend
-* [[dvd_rip]] - a small DVD ripper using libmpv as backend
+* [[dvd_player]] - DVD player using libmpv as backend
+* [[dvd_rip]] - DVD ripper bash script using ffmpeg
+* [[dvd_trip]] - DVD ripper using libmpv as backend
 * [[dvd_debug]] - display extensive information about a DVD
 
 == Building ==
