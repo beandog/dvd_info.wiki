@@ -4,27 +4,9 @@ dvd_info must be compiled using ''--with-libmpv''
 
 See also ''man dvd_player''
 
-== Usage ==
-
-<pre>
-dvd_player [path] [options]
-
-Options:
-  -f, --fullscreen              Display in fullscreen mode
-  -t, --track <#>               Playback track number (default: longest valid)
-  -c, --chapter <#>[-#]         Playback chapter number or range (default: all)
-  -a, --alang <language>        Select audio language, two character code (default: first audio track)
-  -A, --aid <#>                 Select audio track ID
-  -s, --slang <language>        Select subtitles language, two character code (default: no subtitles)
-  -S, --sid <#>                 Select subtitles track ID
-  -d, --detelecine              Detelecine video
-  -v, --verbose                 Verbose output
-  -h, --help			Show this help text and exit
-</pre>
-
 == MPV Configuration ==
 
-Since dvd_player uses libmpv as its backend, it can also use its configuration syntax for playback. See mpv's documentation [https://mpv.io/manual/stable/#configuration-files here] for more details.
+Since dvd_player uses libmpv as its backend, it can also use its configuration syntax for playback. See [https://mpv.io/manual/stable/#configuration-files mpv's documentation] for more details.
 
 Your configuration file is read from '''~/.config/dvd_player/mpv.conf'''
 
