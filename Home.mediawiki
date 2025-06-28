@@ -169,7 +169,7 @@ Install build packages and multimedia dependencies:
 
 <pre>
 pkg install gcc libdvdread pkgconf mpv
-cd /usr/ports/multimedia/libdvdcss && make
+cd /usr/ports/multimedia/libdvdcss && make && sudo make install
 </pre>
 
 Your user must be in the ''operator'' group. You can edit ''/etc/group'' and add your user there:
