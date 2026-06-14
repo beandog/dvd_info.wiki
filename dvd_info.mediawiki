@@ -42,7 +42,7 @@ CHAPTER06NAME=Chapter 06
 You can then use mkvmerge to import it:
 
 <pre>
-mkvmerge -o dvd_video.mkv --chapters chapters.txt dvd_video.mpg
+mkvmerge -o dvd_video.mkv --chapters chapters.txt dvd_video.mp4
 </pre>
 
 == Other Outputs ==
