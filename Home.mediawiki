@@ -15,11 +15,9 @@ Programs include:
 
 == Building ==
 
-For dvd_info programs to work, '''libdvdread''' library must be installed.
+For dvd_info programs to build, you will need '''libdvdread''' and ''libdvdcss''' libraries.
 
-The library that needs to be installed for dvd_info to work is '''libdvdread''' and '''libdvdcss'''.
-
-You will need '''cmake''' to build and install the programs.
+You will need '''cmake''' to build and install the programs from source:
 
 <pre>
 cmake .
