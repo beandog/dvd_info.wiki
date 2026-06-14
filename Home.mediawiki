@@ -15,22 +15,19 @@ Programs include:
 
 == Building ==
 
-The two libraries that need to be installed for dvd_info to work are '''libdvdread''' and '''libdvdcss'''.
+For dvd_info programs to work, '''libdvdread''' library must be installed.
 
-You can use standard configure, make, make install scripts to build and install the program.
+The library that needs to be installed for dvd_info to work is '''libdvdread''' and '''libdvdcss'''.
+
+You will need '''cmake''' to build and install the programs.
 
 <pre>
-./configure
+cmake .
 make
 sudo make install
 </pre>
 
 If you want to build dvd_player and dvd_trip you will need '''libmpv''' (part of [https://mpv.io/ mpv]) installed on your system. Then, pass the build option to configure.
-
-<pre>./configure --with-libmpv
-make
-sudo make install
-</pre>
 
 == Device Name ==
 
@@ -49,12 +46,12 @@ dvd_info has been tested on Linux, FreeBSD, Cygwin, and MSYS2. Building with gcc
 
 == Gentoo ==
 
-You will need to install libdvdread and libdvdcss. If you want '''dvd_player''' and '''dvd_trip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_trip will crash.
+You will need to install libdvdread. If you want '''dvd_player''' and '''dvd_trip''', you will need to install mpv with '''libmpv''' and '''dvd''' USE flags. You will also have to build ffmpeg with '''opus''' and '''encode''', otherwise dvd_trip will crash.
 
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv
+cmake .
 make
 sudo make install
 </pre>
@@ -70,7 +67,7 @@ sudo gpasswd -a beandog cdrom
 If you are installing dvd_info from source, these are the packages you'll need installed:
 
 <pre>
-sudo apt install build-essential libdvd-pkg libmpv-dev libtool-bin
+sudo apt install build-essential libdvd-pkg libmpv-dev libtool-bin cmake
 </pre>
 
 If you want to install dvd_player and dvd_trip, you will need libmpv-dev and libvpx9 as well:
@@ -88,7 +85,7 @@ sudo dpkg-configure libdvd-pkg
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv
+cmake .
 make
 sudo make install
 </pre>
@@ -112,7 +109,7 @@ sudo dnf group install "C Development Tools and Libraries" "Development Tools"
 sudo dnf install libdvdread libdvdread-devel
 </pre>
 
-To build dvd_player and dvd_trip you'll need to run ''./configure --with-libmpv'' after installing these:
+To build dvd_player and dvd_trip you'll need mpv; for dvd_trip you'll need VPX and Opus libraries:
 
 <pre>
 sudo dnf install mpv-devel libvpx libopusenc
@@ -135,7 +132,7 @@ sudo dnf install libx264 libx265
 Standard install should work now:
 
 <pre>
-./configure --with-libmpv
+cmake .
 make
 sudo make install
 </pre>
@@ -148,11 +145,8 @@ Install build packages and multimedia dependencies:
 sudo pacman -S gcc pkgconf make autoconf automake libdvdread libdvdcss mpv
 </code>
 
-The autoconf scripts from git need to be updated for your OS, and then you can run configure and make like normal:
-
 <code>
-autoreconf -fi
-./configure --with-libmpv
+cmake .
 make
 sudo make install
 </code>
