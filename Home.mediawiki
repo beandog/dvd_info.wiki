@@ -160,7 +160,7 @@ sudo gpasswd -a beandog optical
 Install build packages and multimedia dependencies:
 
 <pre>
-pkg install gcc libdvdread pkgconf mpv
+pkg install gcc cmake libdvdread pkgconf mpv
 cd /usr/ports/multimedia/libdvdcss && make && sudo make install
 </pre>
 
